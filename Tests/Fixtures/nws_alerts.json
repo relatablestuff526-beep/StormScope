@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:test-1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-83.5, 42.1], [-83.1, 42.1], [-83.1, 42.4], [-83.5, 42.4], [-83.5, 42.1]]]
+      },
+      "properties": {
+        "id": "urn:oid:test-1",
+        "event": "Severe Thunderstorm Warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "status": "Actual",
+        "messageType": "Alert",
+        "senderName": "NWS Detroit/Pontiac MI",
+        "areaDesc": "Wayne County, MI; Monroe County, MI",
+        "geocode": { "SAME": ["026163", "026115"], "UGC": ["MIC163", "MIC115"] },
+        "affectedZones": ["https://api.weather.gov/zones/county/MIC163"],
+        "sent": "2026-12-30T03:00:00+00:00",
+        "effective": "2026-12-30T03:00:00+00:00",
+        "expires": "2099-12-30T04:00:00+00:00",
+        "headline": "Severe Thunderstorm Warning issued for Wayne County",
+        "description": "TEST FIXTURE: 60 mph wind gusts and quarter size hail.",
+        "instruction": "Move to an interior room on the lowest floor.",
+        "response": "Shelter",
+        "web": "https://www.weather.gov/dtx/"
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:test-2",
+      "geometry": null,
+      "properties": {
+        "id": "urn:oid:test-2",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "urgency": "Expected",
+        "certainty": "Likely",
+        "status": "Actual",
+        "messageType": "Alert",
+        "senderName": "NWS Detroit/Pontiac MI",
+        "areaDesc": "Oakland County, MI",
+        "geocode": { "SAME": ["026125"], "UGC": ["MIC125"] },
+        "affectedZones": [],
+        "sent": "2026-12-30T02:55:00+00:00",
+        "expires": "2020-01-01T00:00:00+00:00",
+        "description": "Expired fixture alert."
+      }
+    }
+  ]
+}

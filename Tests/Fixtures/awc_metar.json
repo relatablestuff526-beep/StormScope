@@ -1,0 +1,34 @@
+[
+  {
+    "icaoId": "KDTW",
+    "name": "Detroit/Metro",
+    "obsTime": 1798599180,
+    "temp": 0.6,
+    "dewp": -4.4,
+    "wdir": 10,
+    "wspd": 7,
+    "wgst": null,
+    "visib": "10+",
+    "altim": 1019,
+    "fltCat": "VFR",
+    "rawOb": "METAR KDTW 300253Z 01007KT 10SM SCT150 BKN220 01/M04 A3009",
+    "lat": 42.212,
+    "lon": -83.353
+  },
+  {
+    "icaoId": "KONZ",
+    "name": "Grosse Ile",
+    "obsTime": 1798599180,
+    "temp": 1.0,
+    "dewp": -3.0,
+    "wdir": 360,
+    "wspd": 8,
+    "wgst": 15,
+    "visib": 6.0,
+    "altim": 1018.5,
+    "fltCat": "VFR",
+    "rawOb": "METAR KONZ 300255Z 36008G15KT 6SM BKN090 01/M03 A3008",
+    "lat": 42.099,
+    "lon": -83.161
+  }
+]

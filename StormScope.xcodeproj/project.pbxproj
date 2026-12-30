@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8788F00E79A7D086E0C10958 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8CE767B44815193DC29045C /* AppState.swift */; };
+		60524730638425B09B107F8B /* GlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 239A7E8818BB0ACD4AEA9DA5 /* GlobalSearchView.swift */; };
+		FF33332A067D72AABE2B1667 /* LocationManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F53C857578711C803BD9C2A /* LocationManagerView.swift */; };
+		011CA18820C9DEA4CC09C065 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99ED78D04180AA47AED96A27 /* RootView.swift */; };
+		F215F7AA2488AC1406A552A0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A96C7CA523603EAF58C878 /* SettingsView.swift */; };
+		4EB31DA283BB242F2D94D1BB /* StormScopeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4159F41432E07832009D9C5C /* StormScopeApp.swift */; };
+		7784155F640C46D4ACF4E5D2 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F49E05F2B6BCA93D9A674006 /* AppError.swift */; };
+		583A554F878879A71CF087F0 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACCA4BF29F3F54242DE824A /* Constants.swift */; };
+		ECAD4A1F0ADB1FE436DB5488 /* DataFreshness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5940960A85E3E0E7BE23EF7D /* DataFreshness.swift */; };
+		D209B250866457F2F2BC3A6E /* DateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF576B7374D574652152CBD /* DateFormatters.swift */; };
+		5CAB2E3A94478820061CAC5D /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC82775582FBF35D3C6CC86F /* Haptics.swift */; };
+		DA5DDF90A4E13CD6388D2B8F /* MeteorologyCalculations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D84043E298AB8CD2512B9D5 /* MeteorologyCalculations.swift */; };
+		1484701FF73BBED166CCCA2E /* UnitConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA70C0AFF49975B7A9BC1CF /* UnitConverter.swift */; };
+		D8D584D414926A3BEC2DC8DB /* AlertModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2C951C5383C14625365D55 /* AlertModels.swift */; };
+		2354DB9B9266EC2FF4D39AB8 /* AtmosphericModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2A58DA577399D9C829FD0A /* AtmosphericModels.swift */; };
+		68ABF2E894FD3B42C11FD808 /* DiagnosticsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3157B9C2EBC07F22AB8FE3DF /* DiagnosticsModels.swift */; };
+		7B50A34C6ED8A54DEBE8E703 /* ForecastLabModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AA1FC8202E4177FE67231E /* ForecastLabModels.swift */; };
+		BA0AACD5C7732E499D87AB22 /* LocationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E07219E365619B4310246EAC /* LocationModels.swift */; };
+		3B967008A2AB86524D3B7D2F /* ObservationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD7B657D5885F0C7EB4220EC /* ObservationModels.swift */; };
+		13D2D841FEC73D9C6409040F /* RadarModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB2CF9CADCD897A939279F6 /* RadarModels.swift */; };
+		642AC4E71D473CFFDB530838 /* RadioModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DAEA269E35578174197E89C /* RadioModels.swift */; };
+		79FCF35B49F4B15E4F7820D3 /* ReferenceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88599F9FA2EC8ED708364FF /* ReferenceModels.swift */; };
+		43EBFB5CB12AC603D0B8FA65 /* SatelliteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBDBC9517660343B088E01FE /* SatelliteModels.swift */; };
+		EA109DD8B07E569523B37617 /* WeatherModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7875266CCC4539769A7E2444 /* WeatherModels.swift */; };
+		C3425726D8495C4ED97C3AE4 /* WidgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35FEE0D5A33C468CDD051004 /* WidgetModels.swift */; };
+		5262D27CF260D2D1068811D4 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A6550A2D1BFC71E793C981 /* APIClient.swift */; };
+		1A3FD102989A1B553A65AD78 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CC36D6EC5CEF968B1853052 /* NetworkMonitor.swift */; };
+		01F532D247F45D5B9D6504C7 /* AviationWeatherDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080A8A31435A9E5564CB16F0 /* AviationWeatherDataSource.swift */; };
+		FB5AEE5646B2094E75B81B50 /* DataSourceProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4F245A8CA2ABE72E6FFF272 /* DataSourceProtocols.swift */; };
+		0B239EAE422C46CA28D6B490 /* NWSDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA749047ED781ADC5798D58D /* NWSDataSource.swift */; };
+		D6BFC4F63C9D71EA427E3880 /* OpenMeteoDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73978191FD199E42521F5BAB /* OpenMeteoDataSource.swift */; };
+		FE183FDE7818A344393D698D /* RadarDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FCCB6FAEAFE603296809B2 /* RadarDataSource.swift */; };
+		70BB5B69DD29713B6609971D /* SatelliteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22DD65581D1E7F3407CD2185 /* SatelliteDataSource.swift */; };
+		1572BF1360651AE70947ECFB /* WeatherRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B35CDA65416F8610BDFC268 /* WeatherRepository.swift */; };
+		7A43E90D31294E970C4EE2F5 /* CacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A49E599337C409F9408E7C5C /* CacheManager.swift */; };
+		011D529B7BB4FF580FF2E5BB /* ObservationExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9C0901AF9EEBBB3AABB8DC /* ObservationExporter.swift */; };
+		52A3B51E3B3834AA6B5861AD /* SwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCE989F1820861DD031FA6E1 /* SwiftDataModels.swift */; };
+		81F431664E0C07DA387C2816 /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5E7DD9529DC17098BDB090 /* WidgetSnapshotStore.swift */; };
+		F198FBC8263A7C79BAB6DE2D /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF439DBBD011A8ECB351D13A /* LocationService.swift */; };
+		C5EFC74123E91E3C6A3F70B1 /* AlertNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACB730A88C1C06B6B3732A3 /* AlertNotificationManager.swift */; };
+		6031C2CCC083938DB071E777 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F3438D6046966E3A0C776D /* LiveActivityManager.swift */; };
+		B120F0E57B4402D1B8CC506A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A72A05406824CB4F09F74ED4 /* Theme.swift */; };
+		543DA4AE92530D12BCAA71EA /* AtmosphericGauges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 435519772FC5671B4A4DA1DE /* AtmosphericGauges.swift */; };
+		01C8919E4934A4DD5904685B /* DataBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA403DA21A9C03FA1636543 /* DataBadge.swift */; };
+		5508737DEBD86B10E130E20B /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FD2B338A8EB93E0E711ABB /* GlassCard.swift */; };
+		A9FDFC8937D3B754E464370D /* MetricTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F2D2D2312C8D5FDE9186C4E /* MetricTile.swift */; };
+		BDD64C1E431B22C13A282663 /* StateViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9A152802C42ED79A1FB1A38 /* StateViews.swift */; };
+		467B90E683E0FE0223ED9428 /* AtmosphericLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2641C89A26BFF35C0A8DC43 /* AtmosphericLabView.swift */; };
+		D2EBA9A0A4851362F48C23C9 /* CalculatorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97A3218EA1855AEF86D966F8 /* CalculatorsView.swift */; };
+		FA2DC4A68CDC326829668385 /* CommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E47BCBEFD2A62C2446A6D57 /* CommandCenterView.swift */; };
+		51EF2B4CFAE159A5DC05FE5A /* CommandCenterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83032DE659921DC1CB74584E /* CommandCenterViewModel.swift */; };
+		05A930C597CE37FF983A36B3 /* DashboardCustomizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3CFDF3840CE41714D4C5D6D /* DashboardCustomizationView.swift */; };
+		8ABF86158B756D24CF3609F2 /* SoutheastMichiganPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD1718087E6085F16AF9D4D /* SoutheastMichiganPanel.swift */; };
+		D78C5E0FED017060653C2CE9 /* DataCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67568241B254270598A1245F /* DataCenterView.swift */; };
+		F008967BE850FC186D733CA8 /* DiagnosticsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F107EFBF172BB738035F22B /* DiagnosticsStore.swift */; };
+		8AD7B87898CB2874559209E8 /* ForecastLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B1534785F003DD7987EBE9 /* ForecastLabView.swift */; };
+		793CEE4CB5764E9F622CBA2C /* ForecastLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E4C3512775035B85ED97EC7 /* ForecastLabViewModel.swift */; };
+		78AFF82BBDD67EA3392E9BA4 /* ObservationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70BD826F0DD145E93B5E864D /* ObservationEditorView.swift */; };
+		B42DD8790B7E5A152BFEDC2B /* ObservationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CBC376A950DC28186CD7DDC /* ObservationsView.swift */; };
+		42C1BA34ECC982BB83DDFC16 /* RadarMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF8CF9B0E0B6C864CE3CCE63 /* RadarMapView.swift */; };
+		2D3C4E8EC991EF020866B8B2 /* RadarTileOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB67473494B4F5BBA06C5D4 /* RadarTileOverlay.swift */; };
+		10460C76078DB8AE37F64D5E /* RadarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B2DEEC184D5D3E8B6AD0955 /* RadarView.swift */; };
+		A41C9045C5FB9B9524682934 /* RadarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04520BFE346367A40C2690D2 /* RadarViewModel.swift */; };
+		8CE61088B2D201771868C2DF /* MeteorologyDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857671A02F15A09553E79637 /* MeteorologyDiagramView.swift */; };
+		45F2D432BD187D845961491A /* ReferenceLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07331A05C0E102C71B208616 /* ReferenceLibraryView.swift */; };
+		4FCFACF324A728E00F08DBEE /* SatelliteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA62CD2B8953F09C16426C3A /* SatelliteView.swift */; };
+		016DF8C1A321109281087F06 /* SatelliteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5C2C228054310F4732EDB5 /* SatelliteViewModel.swift */; };
+		6750EFE9721D91F292983C9C /* AlertDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE606F4B3D99062BE273F7EB /* AlertDetailView.swift */; };
+		469F2E8CFD11D07F7AF64A03 /* SevereWeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F44655A1C2887DB5C36B895 /* SevereWeatherView.swift */; };
+		FE402112C83E496BA91ADC6B /* SevereWeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A9465685D184E64D301C707 /* SevereWeatherViewModel.swift */; };
+		3E398C7B6AA93E5A96399660 /* OfflineReferenceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FBE1025DC2026EAD06D4ABF /* OfflineReferenceLoader.swift */; };
+		0212BEE16919244E7B02C2EB /* WeatherRadioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD88C74BCDB1DF5D7B99B2C /* WeatherRadioView.swift */; };
+		BC538B3E43C9508994A3E099 /* StormScopeWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5173BD0473881A21E5F10C39 /* StormScopeWidgets.swift */; };
+		8CD843DA102DF1FC2D80DD9D /* WidgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35FEE0D5A33C468CDD051004 /* WidgetModels.swift */; };
+		1CA9D0E09FA0D734458804E1 /* AlertModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2C951C5383C14625365D55 /* AlertModels.swift */; };
+		EE2FB442F156964373B22AD3 /* WeatherModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7875266CCC4539769A7E2444 /* WeatherModels.swift */; };
+		05FEF695E4E8562E29ED5500 /* DataFreshness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5940960A85E3E0E7BE23EF7D /* DataFreshness.swift */; };
+		A002CD6BF1BBB2D616366255 /* UnitConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA70C0AFF49975B7A9BC1CF /* UnitConverter.swift */; };
+		477F09E1FD5F0E81EBD2BDCF /* DateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF576B7374D574652152CBD /* DateFormatters.swift */; };
+		6F3C5E9E9CD6D751F344B26D /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5E7DD9529DC17098BDB090 /* WidgetSnapshotStore.swift */; };
+		BC93AF94F2664057DAB054D2 /* MeteorologyCalculationsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15ED42C0E6BE4CC762688C5E /* MeteorologyCalculationsTests.swift */; };
+		BCBE46607853B04D2711C1AA /* ParsingAndModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DECDBB94BEFA4D168A5AB2A /* ParsingAndModelsTests.swift */; };
+		022415BD5BB6AF4FD59A20FC /* PersistenceAndCachingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89FF17E5A8B23773150CA00E /* PersistenceAndCachingTests.swift */; };
+		39ECA01D86E95CA6BB741543 /* UnitConverterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2241027FBE056FB004DAAC9 /* UnitConverterTests.swift */; };
+		DCC8E8F78EBAAC0347CE320F /* StormScopeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE8BFCA844AEBAC65F4ECFB /* StormScopeUITests.swift */; };
+		FD07ECC18013906F7E7F2B41 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A19AB6FCB76EFBCF2AFA597D /* Assets.xcassets */; };
+		DE657B4F3EFB8E989C4DB18E /* encyclopedia.json in Resources */ = {isa = PBXBuildFile; fileRef = 8507F34D32BCEE9DCFD1DCF3 /* encyclopedia.json */; };
+		2F0D7C35EEAA437307BBF90F /* radio_reference.json in Resources */ = {isa = PBXBuildFile; fileRef = 8AB980FA8BA4FE4A5159C87E /* radio_reference.json */; };
+		5A7463F0D141ADB73EB0515A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5A291704EE3AD452BF8C71B6 /* PrivacyInfo.xcprivacy */; };
+		4E46694579AD04F7E64A41BA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5A291704EE3AD452BF8C71B6 /* PrivacyInfo.xcprivacy */; };
+		C9AD4F6DC19F7000A45F1E45 /* awc_metar.json in Resources */ = {isa = PBXBuildFile; fileRef = 76F5D9880B1B942B82FA0F12 /* awc_metar.json */; };
+		2409860BF12CD52E0EEBDE29 /* nws_alerts.json in Resources */ = {isa = PBXBuildFile; fileRef = BE96C5A0258F4A8EA2192750 /* nws_alerts.json */; };
+		7C60F5F611194E5B4A52E87B /* nws_observation.json in Resources */ = {isa = PBXBuildFile; fileRef = 645648DEB818FF0CD966461A /* nws_observation.json */; };
+		9EBB6FF3114C37148EA3A753 /* rainviewer.json in Resources */ = {isa = PBXBuildFile; fileRef = 5F002D0FF182DD2965F89381 /* rainviewer.json */; };
+		6E066A38048C275E5A61EECC /* StormScopeWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A177B1DB3CE02096B1E2A8DC /* StormScopeWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8E734AC5BD5C12AC89882654 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83215EF6B29E5ADEF5754AB4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9299142FED25F9ACED5850B7;
+			remoteInfo = StormScopeWidgets;
+		};
+		9F00EA4ECA6166AF4173A33C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83215EF6B29E5ADEF5754AB4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 54B75C78F7086ED39D540D99;
+			remoteInfo = StormScope;
+		};
+		36C819C4CD75CF8F4AC33102 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83215EF6B29E5ADEF5754AB4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 54B75C78F7086ED39D540D99;
+			remoteInfo = StormScope;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		10AC8B50BF85A567694FAABA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6E066A38048C275E5A61EECC /* StormScopeWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F8CE767B44815193DC29045C /* App/AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppState.swift"; path = "App/AppState.swift"; sourceTree = "<group>"; };
+		239A7E8818BB0ACD4AEA9DA5 /* App/GlobalSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlobalSearchView.swift"; path = "App/GlobalSearchView.swift"; sourceTree = "<group>"; };
+		1F53C857578711C803BD9C2A /* App/LocationManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LocationManagerView.swift"; path = "App/LocationManagerView.swift"; sourceTree = "<group>"; };
+		99ED78D04180AA47AED96A27 /* App/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RootView.swift"; path = "App/RootView.swift"; sourceTree = "<group>"; };
+		47A96C7CA523603EAF58C878 /* App/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "App/SettingsView.swift"; sourceTree = "<group>"; };
+		4159F41432E07832009D9C5C /* App/StormScopeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StormScopeApp.swift"; path = "App/StormScopeApp.swift"; sourceTree = "<group>"; };
+		435519772FC5671B4A4DA1DE /* Components/AtmosphericGauges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AtmosphericGauges.swift"; path = "Components/AtmosphericGauges.swift"; sourceTree = "<group>"; };
+		9AA403DA21A9C03FA1636543 /* Components/DataBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DataBadge.swift"; path = "Components/DataBadge.swift"; sourceTree = "<group>"; };
+		F8FD2B338A8EB93E0E711ABB /* Components/GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlassCard.swift"; path = "Components/GlassCard.swift"; sourceTree = "<group>"; };
+		5F2D2D2312C8D5FDE9186C4E /* Components/MetricTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MetricTile.swift"; path = "Components/MetricTile.swift"; sourceTree = "<group>"; };
+		A9A152802C42ED79A1FB1A38 /* Components/StateViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StateViews.swift"; path = "Components/StateViews.swift"; sourceTree = "<group>"; };
+		F49E05F2B6BCA93D9A674006 /* Core/AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppError.swift"; path = "Core/AppError.swift"; sourceTree = "<group>"; };
+		BACCA4BF29F3F54242DE824A /* Core/Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Constants.swift"; path = "Core/Constants.swift"; sourceTree = "<group>"; };
+		5940960A85E3E0E7BE23EF7D /* Core/DataFreshness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DataFreshness.swift"; path = "Core/DataFreshness.swift"; sourceTree = "<group>"; };
+		2DF576B7374D574652152CBD /* Core/DateFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DateFormatters.swift"; path = "Core/DateFormatters.swift"; sourceTree = "<group>"; };
+		AC82775582FBF35D3C6CC86F /* Core/Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Haptics.swift"; path = "Core/Haptics.swift"; sourceTree = "<group>"; };
+		3D84043E298AB8CD2512B9D5 /* Core/MeteorologyCalculations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeteorologyCalculations.swift"; path = "Core/MeteorologyCalculations.swift"; sourceTree = "<group>"; };
+		1AA70C0AFF49975B7A9BC1CF /* Core/UnitConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UnitConverter.swift"; path = "Core/UnitConverter.swift"; sourceTree = "<group>"; };
+		080A8A31435A9E5564CB16F0 /* DataSources/AviationWeatherDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AviationWeatherDataSource.swift"; path = "DataSources/AviationWeatherDataSource.swift"; sourceTree = "<group>"; };
+		F4F245A8CA2ABE72E6FFF272 /* DataSources/DataSourceProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DataSourceProtocols.swift"; path = "DataSources/DataSourceProtocols.swift"; sourceTree = "<group>"; };
+		FA749047ED781ADC5798D58D /* DataSources/NWSDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "NWSDataSource.swift"; path = "DataSources/NWSDataSource.swift"; sourceTree = "<group>"; };
+		73978191FD199E42521F5BAB /* DataSources/OpenMeteoDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OpenMeteoDataSource.swift"; path = "DataSources/OpenMeteoDataSource.swift"; sourceTree = "<group>"; };
+		30FCCB6FAEAFE603296809B2 /* DataSources/RadarDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarDataSource.swift"; path = "DataSources/RadarDataSource.swift"; sourceTree = "<group>"; };
+		22DD65581D1E7F3407CD2185 /* DataSources/SatelliteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SatelliteDataSource.swift"; path = "DataSources/SatelliteDataSource.swift"; sourceTree = "<group>"; };
+		0B35CDA65416F8610BDFC268 /* DataSources/WeatherRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WeatherRepository.swift"; path = "DataSources/WeatherRepository.swift"; sourceTree = "<group>"; };
+		A72A05406824CB4F09F74ED4 /* DesignSystem/Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Theme.swift"; path = "DesignSystem/Theme.swift"; sourceTree = "<group>"; };
+		E2641C89A26BFF35C0A8DC43 /* Features/AtmosphericLab/AtmosphericLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AtmosphericLabView.swift"; path = "Features/AtmosphericLab/AtmosphericLabView.swift"; sourceTree = "<group>"; };
+		97A3218EA1855AEF86D966F8 /* Features/AtmosphericLab/CalculatorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CalculatorsView.swift"; path = "Features/AtmosphericLab/CalculatorsView.swift"; sourceTree = "<group>"; };
+		9E47BCBEFD2A62C2446A6D57 /* Features/CommandCenter/CommandCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CommandCenterView.swift"; path = "Features/CommandCenter/CommandCenterView.swift"; sourceTree = "<group>"; };
+		83032DE659921DC1CB74584E /* Features/CommandCenter/CommandCenterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CommandCenterViewModel.swift"; path = "Features/CommandCenter/CommandCenterViewModel.swift"; sourceTree = "<group>"; };
+		B3CFDF3840CE41714D4C5D6D /* Features/CommandCenter/DashboardCustomizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DashboardCustomizationView.swift"; path = "Features/CommandCenter/DashboardCustomizationView.swift"; sourceTree = "<group>"; };
+		6FD1718087E6085F16AF9D4D /* Features/CommandCenter/SoutheastMichiganPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SoutheastMichiganPanel.swift"; path = "Features/CommandCenter/SoutheastMichiganPanel.swift"; sourceTree = "<group>"; };
+		67568241B254270598A1245F /* Features/DataCenter/DataCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DataCenterView.swift"; path = "Features/DataCenter/DataCenterView.swift"; sourceTree = "<group>"; };
+		9F107EFBF172BB738035F22B /* Features/DataCenter/DiagnosticsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DiagnosticsStore.swift"; path = "Features/DataCenter/DiagnosticsStore.swift"; sourceTree = "<group>"; };
+		48B1534785F003DD7987EBE9 /* Features/ForecastLab/ForecastLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ForecastLabView.swift"; path = "Features/ForecastLab/ForecastLabView.swift"; sourceTree = "<group>"; };
+		2E4C3512775035B85ED97EC7 /* Features/ForecastLab/ForecastLabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ForecastLabViewModel.swift"; path = "Features/ForecastLab/ForecastLabViewModel.swift"; sourceTree = "<group>"; };
+		70BD826F0DD145E93B5E864D /* Features/Observations/ObservationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ObservationEditorView.swift"; path = "Features/Observations/ObservationEditorView.swift"; sourceTree = "<group>"; };
+		6CBC376A950DC28186CD7DDC /* Features/Observations/ObservationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ObservationsView.swift"; path = "Features/Observations/ObservationsView.swift"; sourceTree = "<group>"; };
+		FF8CF9B0E0B6C864CE3CCE63 /* Features/Radar/RadarMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarMapView.swift"; path = "Features/Radar/RadarMapView.swift"; sourceTree = "<group>"; };
+		8EB67473494B4F5BBA06C5D4 /* Features/Radar/RadarTileOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarTileOverlay.swift"; path = "Features/Radar/RadarTileOverlay.swift"; sourceTree = "<group>"; };
+		0B2DEEC184D5D3E8B6AD0955 /* Features/Radar/RadarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarView.swift"; path = "Features/Radar/RadarView.swift"; sourceTree = "<group>"; };
+		04520BFE346367A40C2690D2 /* Features/Radar/RadarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarViewModel.swift"; path = "Features/Radar/RadarViewModel.swift"; sourceTree = "<group>"; };
+		857671A02F15A09553E79637 /* Features/ReferenceLibrary/MeteorologyDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeteorologyDiagramView.swift"; path = "Features/ReferenceLibrary/MeteorologyDiagramView.swift"; sourceTree = "<group>"; };
+		07331A05C0E102C71B208616 /* Features/ReferenceLibrary/ReferenceLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ReferenceLibraryView.swift"; path = "Features/ReferenceLibrary/ReferenceLibraryView.swift"; sourceTree = "<group>"; };
+		FA62CD2B8953F09C16426C3A /* Features/Satellite/SatelliteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SatelliteView.swift"; path = "Features/Satellite/SatelliteView.swift"; sourceTree = "<group>"; };
+		8C5C2C228054310F4732EDB5 /* Features/Satellite/SatelliteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SatelliteViewModel.swift"; path = "Features/Satellite/SatelliteViewModel.swift"; sourceTree = "<group>"; };
+		DE606F4B3D99062BE273F7EB /* Features/SevereWeather/AlertDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AlertDetailView.swift"; path = "Features/SevereWeather/AlertDetailView.swift"; sourceTree = "<group>"; };
+		9F44655A1C2887DB5C36B895 /* Features/SevereWeather/SevereWeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SevereWeatherView.swift"; path = "Features/SevereWeather/SevereWeatherView.swift"; sourceTree = "<group>"; };
+		9A9465685D184E64D301C707 /* Features/SevereWeather/SevereWeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SevereWeatherViewModel.swift"; path = "Features/SevereWeather/SevereWeatherViewModel.swift"; sourceTree = "<group>"; };
+		1FBE1025DC2026EAD06D4ABF /* Features/WeatherRadio/OfflineReferenceLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OfflineReferenceLoader.swift"; path = "Features/WeatherRadio/OfflineReferenceLoader.swift"; sourceTree = "<group>"; };
+		2BD88C74BCDB1DF5D7B99B2C /* Features/WeatherRadio/WeatherRadioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WeatherRadioView.swift"; path = "Features/WeatherRadio/WeatherRadioView.swift"; sourceTree = "<group>"; };
+		FF439DBBD011A8ECB351D13A /* Location/LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LocationService.swift"; path = "Location/LocationService.swift"; sourceTree = "<group>"; };
+		6F2C951C5383C14625365D55 /* Models/AlertModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AlertModels.swift"; path = "Models/AlertModels.swift"; sourceTree = "<group>"; };
+		EB2A58DA577399D9C829FD0A /* Models/AtmosphericModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AtmosphericModels.swift"; path = "Models/AtmosphericModels.swift"; sourceTree = "<group>"; };
+		3157B9C2EBC07F22AB8FE3DF /* Models/DiagnosticsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DiagnosticsModels.swift"; path = "Models/DiagnosticsModels.swift"; sourceTree = "<group>"; };
+		F1AA1FC8202E4177FE67231E /* Models/ForecastLabModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ForecastLabModels.swift"; path = "Models/ForecastLabModels.swift"; sourceTree = "<group>"; };
+		E07219E365619B4310246EAC /* Models/LocationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LocationModels.swift"; path = "Models/LocationModels.swift"; sourceTree = "<group>"; };
+		DD7B657D5885F0C7EB4220EC /* Models/ObservationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ObservationModels.swift"; path = "Models/ObservationModels.swift"; sourceTree = "<group>"; };
+		8FB2CF9CADCD897A939279F6 /* Models/RadarModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadarModels.swift"; path = "Models/RadarModels.swift"; sourceTree = "<group>"; };
+		3DAEA269E35578174197E89C /* Models/RadioModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RadioModels.swift"; path = "Models/RadioModels.swift"; sourceTree = "<group>"; };
+		E88599F9FA2EC8ED708364FF /* Models/ReferenceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ReferenceModels.swift"; path = "Models/ReferenceModels.swift"; sourceTree = "<group>"; };
+		EBDBC9517660343B088E01FE /* Models/SatelliteModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SatelliteModels.swift"; path = "Models/SatelliteModels.swift"; sourceTree = "<group>"; };
+		7875266CCC4539769A7E2444 /* Models/WeatherModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WeatherModels.swift"; path = "Models/WeatherModels.swift"; sourceTree = "<group>"; };
+		35FEE0D5A33C468CDD051004 /* Models/WidgetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WidgetModels.swift"; path = "Models/WidgetModels.swift"; sourceTree = "<group>"; };
+		55A6550A2D1BFC71E793C981 /* Networking/APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "APIClient.swift"; path = "Networking/APIClient.swift"; sourceTree = "<group>"; };
+		5CC36D6EC5CEF968B1853052 /* Networking/NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "NetworkMonitor.swift"; path = "Networking/NetworkMonitor.swift"; sourceTree = "<group>"; };
+		7ACB730A88C1C06B6B3732A3 /* Notifications/AlertNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AlertNotificationManager.swift"; path = "Notifications/AlertNotificationManager.swift"; sourceTree = "<group>"; };
+		D7F3438D6046966E3A0C776D /* Notifications/LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LiveActivityManager.swift"; path = "Notifications/LiveActivityManager.swift"; sourceTree = "<group>"; };
+		A49E599337C409F9408E7C5C /* Persistence/CacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CacheManager.swift"; path = "Persistence/CacheManager.swift"; sourceTree = "<group>"; };
+		DC9C0901AF9EEBBB3AABB8DC /* Persistence/ObservationExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ObservationExporter.swift"; path = "Persistence/ObservationExporter.swift"; sourceTree = "<group>"; };
+		CCE989F1820861DD031FA6E1 /* Persistence/SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SwiftDataModels.swift"; path = "Persistence/SwiftDataModels.swift"; sourceTree = "<group>"; };
+		7C5E7DD9529DC17098BDB090 /* Persistence/WidgetSnapshotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WidgetSnapshotStore.swift"; path = "Persistence/WidgetSnapshotStore.swift"; sourceTree = "<group>"; };
+		A19AB6FCB76EFBCF2AFA597D /* Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		1E53660AC5F60F264CF94E9B /* Resources/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Resources/Info.plist"; sourceTree = "<group>"; };
+		5A291704EE3AD452BF8C71B6 /* Resources/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = "PrivacyInfo.xcprivacy"; path = "Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		AD6CD3078BAADBE403DFEF81 /* Resources/WidgetInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "WidgetInfo.plist"; path = "Resources/WidgetInfo.plist"; sourceTree = "<group>"; };
+		8507F34D32BCEE9DCFD1DCF3 /* Resources/encyclopedia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "encyclopedia.json"; path = "Resources/encyclopedia.json"; sourceTree = "<group>"; };
+		8AB980FA8BA4FE4A5159C87E /* Resources/radio_reference.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "radio_reference.json"; path = "Resources/radio_reference.json"; sourceTree = "<group>"; };
+		76F5D9880B1B942B82FA0F12 /* Tests/Fixtures/awc_metar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "awc_metar.json"; path = "Tests/Fixtures/awc_metar.json"; sourceTree = "<group>"; };
+		BE96C5A0258F4A8EA2192750 /* Tests/Fixtures/nws_alerts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "nws_alerts.json"; path = "Tests/Fixtures/nws_alerts.json"; sourceTree = "<group>"; };
+		645648DEB818FF0CD966461A /* Tests/Fixtures/nws_observation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "nws_observation.json"; path = "Tests/Fixtures/nws_observation.json"; sourceTree = "<group>"; };
+		5F002D0FF182DD2965F89381 /* Tests/Fixtures/rainviewer.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "rainviewer.json"; path = "Tests/Fixtures/rainviewer.json"; sourceTree = "<group>"; };
+		15ED42C0E6BE4CC762688C5E /* Tests/MeteorologyCalculationsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeteorologyCalculationsTests.swift"; path = "Tests/MeteorologyCalculationsTests.swift"; sourceTree = "<group>"; };
+		6DECDBB94BEFA4D168A5AB2A /* Tests/ParsingAndModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ParsingAndModelsTests.swift"; path = "Tests/ParsingAndModelsTests.swift"; sourceTree = "<group>"; };
+		89FF17E5A8B23773150CA00E /* Tests/PersistenceAndCachingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PersistenceAndCachingTests.swift"; path = "Tests/PersistenceAndCachingTests.swift"; sourceTree = "<group>"; };
+		B2241027FBE056FB004DAAC9 /* Tests/UnitConverterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UnitConverterTests.swift"; path = "Tests/UnitConverterTests.swift"; sourceTree = "<group>"; };
+		4CE8BFCA844AEBAC65F4ECFB /* UITests/StormScopeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StormScopeUITests.swift"; path = "UITests/StormScopeUITests.swift"; sourceTree = "<group>"; };
+		5173BD0473881A21E5F10C39 /* Widgets/StormScopeWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StormScopeWidgets.swift"; path = "Widgets/StormScopeWidgets.swift"; sourceTree = "<group>"; };
+		95F1D14B3D43C7999BF03CAC /* StormScope.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StormScope.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A177B1DB3CE02096B1E2A8DC /* StormScopeWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StormScopeWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E069F5868EE9C342D1467973 /* StormScopeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StormScopeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0826217A09D8F5112D938918 /* StormScopeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StormScopeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CFB93BEF0A6DDFF261962CDB /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		EC90A751042DEAFD7E3EBB3D /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		DD51AD0719D2E885DFE8CA12 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		10DD917F4D3CECF753F94C72 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		75BA22184DF6F0889AF3CA14 = {
+			isa = PBXGroup;
+			children = (
+				F8CE767B44815193DC29045C /* App/AppState.swift */,
+				239A7E8818BB0ACD4AEA9DA5 /* App/GlobalSearchView.swift */,
+				1F53C857578711C803BD9C2A /* App/LocationManagerView.swift */,
+				99ED78D04180AA47AED96A27 /* App/RootView.swift */,
+				47A96C7CA523603EAF58C878 /* App/SettingsView.swift */,
+				4159F41432E07832009D9C5C /* App/StormScopeApp.swift */,
+				435519772FC5671B4A4DA1DE /* Components/AtmosphericGauges.swift */,
+				9AA403DA21A9C03FA1636543 /* Components/DataBadge.swift */,
+				F8FD2B338A8EB93E0E711ABB /* Components/GlassCard.swift */,
+				5F2D2D2312C8D5FDE9186C4E /* Components/MetricTile.swift */,
+				A9A152802C42ED79A1FB1A38 /* Components/StateViews.swift */,
+				F49E05F2B6BCA93D9A674006 /* Core/AppError.swift */,
+				BACCA4BF29F3F54242DE824A /* Core/Constants.swift */,
+				5940960A85E3E0E7BE23EF7D /* Core/DataFreshness.swift */,
+				2DF576B7374D574652152CBD /* Core/DateFormatters.swift */,
+				AC82775582FBF35D3C6CC86F /* Core/Haptics.swift */,
+				3D84043E298AB8CD2512B9D5 /* Core/MeteorologyCalculations.swift */,
+				1AA70C0AFF49975B7A9BC1CF /* Core/UnitConverter.swift */,
+				080A8A31435A9E5564CB16F0 /* DataSources/AviationWeatherDataSource.swift */,
+				F4F245A8CA2ABE72E6FFF272 /* DataSources/DataSourceProtocols.swift */,
+				FA749047ED781ADC5798D58D /* DataSources/NWSDataSource.swift */,
+				73978191FD199E42521F5BAB /* DataSources/OpenMeteoDataSource.swift */,
+				30FCCB6FAEAFE603296809B2 /* DataSources/RadarDataSource.swift */,
+				22DD65581D1E7F3407CD2185 /* DataSources/SatelliteDataSource.swift */,
+				0B35CDA65416F8610BDFC268 /* DataSources/WeatherRepository.swift */,
+				A72A05406824CB4F09F74ED4 /* DesignSystem/Theme.swift */,
+				E2641C89A26BFF35C0A8DC43 /* Features/AtmosphericLab/AtmosphericLabView.swift */,
+				97A3218EA1855AEF86D966F8 /* Features/AtmosphericLab/CalculatorsView.swift */,
+				9E47BCBEFD2A62C2446A6D57 /* Features/CommandCenter/CommandCenterView.swift */,
+				83032DE659921DC1CB74584E /* Features/CommandCenter/CommandCenterViewModel.swift */,
+				B3CFDF3840CE41714D4C5D6D /* Features/CommandCenter/DashboardCustomizationView.swift */,
+				6FD1718087E6085F16AF9D4D /* Features/CommandCenter/SoutheastMichiganPanel.swift */,
+				67568241B254270598A1245F /* Features/DataCenter/DataCenterView.swift */,
+				9F107EFBF172BB738035F22B /* Features/DataCenter/DiagnosticsStore.swift */,
+				48B1534785F003DD7987EBE9 /* Features/ForecastLab/ForecastLabView.swift */,
+				2E4C3512775035B85ED97EC7 /* Features/ForecastLab/ForecastLabViewModel.swift */,
+				70BD826F0DD145E93B5E864D /* Features/Observations/ObservationEditorView.swift */,
+				6CBC376A950DC28186CD7DDC /* Features/Observations/ObservationsView.swift */,
+				FF8CF9B0E0B6C864CE3CCE63 /* Features/Radar/RadarMapView.swift */,
+				8EB67473494B4F5BBA06C5D4 /* Features/Radar/RadarTileOverlay.swift */,
+				0B2DEEC184D5D3E8B6AD0955 /* Features/Radar/RadarView.swift */,
+				04520BFE346367A40C2690D2 /* Features/Radar/RadarViewModel.swift */,
+				857671A02F15A09553E79637 /* Features/ReferenceLibrary/MeteorologyDiagramView.swift */,
+				07331A05C0E102C71B208616 /* Features/ReferenceLibrary/ReferenceLibraryView.swift */,
+				FA62CD2B8953F09C16426C3A /* Features/Satellite/SatelliteView.swift */,
+				8C5C2C228054310F4732EDB5 /* Features/Satellite/SatelliteViewModel.swift */,
+				DE606F4B3D99062BE273F7EB /* Features/SevereWeather/AlertDetailView.swift */,
+				9F44655A1C2887DB5C36B895 /* Features/SevereWeather/SevereWeatherView.swift */,
+				9A9465685D184E64D301C707 /* Features/SevereWeather/SevereWeatherViewModel.swift */,
+				1FBE1025DC2026EAD06D4ABF /* Features/WeatherRadio/OfflineReferenceLoader.swift */,
+				2BD88C74BCDB1DF5D7B99B2C /* Features/WeatherRadio/WeatherRadioView.swift */,
+				FF439DBBD011A8ECB351D13A /* Location/LocationService.swift */,
+				6F2C951C5383C14625365D55 /* Models/AlertModels.swift */,
+				EB2A58DA577399D9C829FD0A /* Models/AtmosphericModels.swift */,
+				3157B9C2EBC07F22AB8FE3DF /* Models/DiagnosticsModels.swift */,
+				F1AA1FC8202E4177FE67231E /* Models/ForecastLabModels.swift */,
+				E07219E365619B4310246EAC /* Models/LocationModels.swift */,
+				DD7B657D5885F0C7EB4220EC /* Models/ObservationModels.swift */,
+				8FB2CF9CADCD897A939279F6 /* Models/RadarModels.swift */,
+				3DAEA269E35578174197E89C /* Models/RadioModels.swift */,
+				E88599F9FA2EC8ED708364FF /* Models/ReferenceModels.swift */,
+				EBDBC9517660343B088E01FE /* Models/SatelliteModels.swift */,
+				7875266CCC4539769A7E2444 /* Models/WeatherModels.swift */,
+				35FEE0D5A33C468CDD051004 /* Models/WidgetModels.swift */,
+				55A6550A2D1BFC71E793C981 /* Networking/APIClient.swift */,
+				5CC36D6EC5CEF968B1853052 /* Networking/NetworkMonitor.swift */,
+				7ACB730A88C1C06B6B3732A3 /* Notifications/AlertNotificationManager.swift */,
+				D7F3438D6046966E3A0C776D /* Notifications/LiveActivityManager.swift */,
+				A49E599337C409F9408E7C5C /* Persistence/CacheManager.swift */,
+				DC9C0901AF9EEBBB3AABB8DC /* Persistence/ObservationExporter.swift */,
+				CCE989F1820861DD031FA6E1 /* Persistence/SwiftDataModels.swift */,
+				7C5E7DD9529DC17098BDB090 /* Persistence/WidgetSnapshotStore.swift */,
+				A19AB6FCB76EFBCF2AFA597D /* Resources/Assets.xcassets */,
+				1E53660AC5F60F264CF94E9B /* Resources/Info.plist */,
+				5A291704EE3AD452BF8C71B6 /* Resources/PrivacyInfo.xcprivacy */,
+				AD6CD3078BAADBE403DFEF81 /* Resources/WidgetInfo.plist */,
+				8507F34D32BCEE9DCFD1DCF3 /* Resources/encyclopedia.json */,
+				8AB980FA8BA4FE4A5159C87E /* Resources/radio_reference.json */,
+				76F5D9880B1B942B82FA0F12 /* Tests/Fixtures/awc_metar.json */,
+				BE96C5A0258F4A8EA2192750 /* Tests/Fixtures/nws_alerts.json */,
+				645648DEB818FF0CD966461A /* Tests/Fixtures/nws_observation.json */,
+				5F002D0FF182DD2965F89381 /* Tests/Fixtures/rainviewer.json */,
+				15ED42C0E6BE4CC762688C5E /* Tests/MeteorologyCalculationsTests.swift */,
+				6DECDBB94BEFA4D168A5AB2A /* Tests/ParsingAndModelsTests.swift */,
+				89FF17E5A8B23773150CA00E /* Tests/PersistenceAndCachingTests.swift */,
+				B2241027FBE056FB004DAAC9 /* Tests/UnitConverterTests.swift */,
+				4CE8BFCA844AEBAC65F4ECFB /* UITests/StormScopeUITests.swift */,
+				5173BD0473881A21E5F10C39 /* Widgets/StormScopeWidgets.swift */,
+				D0DCB6FDE56443DA01C643B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0DCB6FDE56443DA01C643B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				95F1D14B3D43C7999BF03CAC /* StormScope.app */,
+				A177B1DB3CE02096B1E2A8DC /* StormScopeWidgets.appex */,
+				E069F5868EE9C342D1467973 /* StormScopeTests.xctest */,
+				0826217A09D8F5112D938918 /* StormScopeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		54B75C78F7086ED39D540D99 /* StormScope */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFB7885D76359168797C52CE;
+			buildPhases = (
+				153A15501B6B8C1CF380A966,
+				CFB93BEF0A6DDFF261962CDB,
+				8A94FC21A397F4D1CFDA0851,
+				10AC8B50BF85A567694FAABA,
+			);
+			buildRules = ( );
+			dependencies = (
+				40EF1D8115C5AECB71440D9A,
+			);
+			name = StormScope;
+			productName = StormScope;
+			productReference = 95F1D14B3D43C7999BF03CAC;
+			productType = "com.apple.product-type.application";
+		};
+		9299142FED25F9ACED5850B7 /* StormScopeWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 937ABCC0DCF2DC57C3418869;
+			buildPhases = (
+				39F60EAE9A994A720B8B4990,
+				EC90A751042DEAFD7E3EBB3D,
+				2BCC72DCDAFEA0271ED35D27,
+			);
+			buildRules = ( );
+			dependencies = (
+			);
+			name = StormScopeWidgets;
+			productName = StormScopeWidgets;
+			productReference = A177B1DB3CE02096B1E2A8DC;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E5F194B87C152E320229BB23 /* StormScopeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B167E46C790D5D26125A41B7;
+			buildPhases = (
+				FEF7E0117B40E71C0A3805EE,
+				DD51AD0719D2E885DFE8CA12,
+				F4D40309503B2615EB317DC4,
+			);
+			buildRules = ( );
+			dependencies = (
+				B89757025F23FA7541CFE2F7,
+			);
+			name = StormScopeTests;
+			productName = StormScopeTests;
+			productReference = E069F5868EE9C342D1467973;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4A415CA36520D41C60F724C6 /* StormScopeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8396528D935192C76A05240F;
+			buildPhases = (
+				683715FF397F8614BC3C14F8,
+				10DD917F4D3CECF753F94C72,
+				906F17B4DD5DD20D95FBA8D1,
+			);
+			buildRules = ( );
+			dependencies = (
+				80A876DF8F1AE296227DA65B,
+			);
+			name = StormScopeUITests;
+			productName = StormScopeUITests;
+			productReference = 0826217A09D8F5112D938918;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83215EF6B29E5ADEF5754AB4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; };
+			buildConfigurationList = ADF5BB046D180DEDBD4ACB09;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = ( en, Base, );
+			mainGroup = 75BA22184DF6F0889AF3CA14;
+			productRefGroup = D0DCB6FDE56443DA01C643B8;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ( 54B75C78F7086ED39D540D99, 9299142FED25F9ACED5850B7, E5F194B87C152E320229BB23, 4A415CA36520D41C60F724C6, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A94FC21A397F4D1CFDA0851 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+			FD07ECC18013906F7E7F2B41 /* Assets.xcassets */,
+			DE657B4F3EFB8E989C4DB18E /* encyclopedia.json */,
+			2F0D7C35EEAA437307BBF90F /* radio_reference.json */,
+			5A7463F0D141ADB73EB0515A /* PrivacyInfo.xcprivacy */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		2BCC72DCDAFEA0271ED35D27 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+			4E46694579AD04F7E64A41BA /* PrivacyInfo.xcprivacy */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		F4D40309503B2615EB317DC4 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+			C9AD4F6DC19F7000A45F1E45 /* awc_metar.json */,
+			2409860BF12CD52E0EEBDE29 /* nws_alerts.json */,
+			7C60F5F611194E5B4A52E87B /* nws_observation.json */,
+			9EBB6FF3114C37148EA3A753 /* rainviewer.json */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		906F17B4DD5DD20D95FBA8D1 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+		); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		153A15501B6B8C1CF380A966 /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			8788F00E79A7D086E0C10958 /* AppState.swift */,
+			60524730638425B09B107F8B /* GlobalSearchView.swift */,
+			FF33332A067D72AABE2B1667 /* LocationManagerView.swift */,
+			011CA18820C9DEA4CC09C065 /* RootView.swift */,
+			F215F7AA2488AC1406A552A0 /* SettingsView.swift */,
+			4EB31DA283BB242F2D94D1BB /* StormScopeApp.swift */,
+			7784155F640C46D4ACF4E5D2 /* AppError.swift */,
+			583A554F878879A71CF087F0 /* Constants.swift */,
+			ECAD4A1F0ADB1FE436DB5488 /* DataFreshness.swift */,
+			D209B250866457F2F2BC3A6E /* DateFormatters.swift */,
+			5CAB2E3A94478820061CAC5D /* Haptics.swift */,
+			DA5DDF90A4E13CD6388D2B8F /* MeteorologyCalculations.swift */,
+			1484701FF73BBED166CCCA2E /* UnitConverter.swift */,
+			D8D584D414926A3BEC2DC8DB /* AlertModels.swift */,
+			2354DB9B9266EC2FF4D39AB8 /* AtmosphericModels.swift */,
+			68ABF2E894FD3B42C11FD808 /* DiagnosticsModels.swift */,
+			7B50A34C6ED8A54DEBE8E703 /* ForecastLabModels.swift */,
+			BA0AACD5C7732E499D87AB22 /* LocationModels.swift */,
+			3B967008A2AB86524D3B7D2F /* ObservationModels.swift */,
+			13D2D841FEC73D9C6409040F /* RadarModels.swift */,
+			642AC4E71D473CFFDB530838 /* RadioModels.swift */,
+			79FCF35B49F4B15E4F7820D3 /* ReferenceModels.swift */,
+			43EBFB5CB12AC603D0B8FA65 /* SatelliteModels.swift */,
+			EA109DD8B07E569523B37617 /* WeatherModels.swift */,
+			C3425726D8495C4ED97C3AE4 /* WidgetModels.swift */,
+			5262D27CF260D2D1068811D4 /* APIClient.swift */,
+			1A3FD102989A1B553A65AD78 /* NetworkMonitor.swift */,
+			01F532D247F45D5B9D6504C7 /* AviationWeatherDataSource.swift */,
+			FB5AEE5646B2094E75B81B50 /* DataSourceProtocols.swift */,
+			0B239EAE422C46CA28D6B490 /* NWSDataSource.swift */,
+			D6BFC4F63C9D71EA427E3880 /* OpenMeteoDataSource.swift */,
+			FE183FDE7818A344393D698D /* RadarDataSource.swift */,
+			70BB5B69DD29713B6609971D /* SatelliteDataSource.swift */,
+			1572BF1360651AE70947ECFB /* WeatherRepository.swift */,
+			7A43E90D31294E970C4EE2F5 /* CacheManager.swift */,
+			011D529B7BB4FF580FF2E5BB /* ObservationExporter.swift */,
+			52A3B51E3B3834AA6B5861AD /* SwiftDataModels.swift */,
+			81F431664E0C07DA387C2816 /* WidgetSnapshotStore.swift */,
+			F198FBC8263A7C79BAB6DE2D /* LocationService.swift */,
+			C5EFC74123E91E3C6A3F70B1 /* AlertNotificationManager.swift */,
+			6031C2CCC083938DB071E777 /* LiveActivityManager.swift */,
+			B120F0E57B4402D1B8CC506A /* Theme.swift */,
+			543DA4AE92530D12BCAA71EA /* AtmosphericGauges.swift */,
+			01C8919E4934A4DD5904685B /* DataBadge.swift */,
+			5508737DEBD86B10E130E20B /* GlassCard.swift */,
+			A9FDFC8937D3B754E464370D /* MetricTile.swift */,
+			BDD64C1E431B22C13A282663 /* StateViews.swift */,
+			467B90E683E0FE0223ED9428 /* AtmosphericLabView.swift */,
+			D2EBA9A0A4851362F48C23C9 /* CalculatorsView.swift */,
+			FA2DC4A68CDC326829668385 /* CommandCenterView.swift */,
+			51EF2B4CFAE159A5DC05FE5A /* CommandCenterViewModel.swift */,
+			05A930C597CE37FF983A36B3 /* DashboardCustomizationView.swift */,
+			8ABF86158B756D24CF3609F2 /* SoutheastMichiganPanel.swift */,
+			D78C5E0FED017060653C2CE9 /* DataCenterView.swift */,
+			F008967BE850FC186D733CA8 /* DiagnosticsStore.swift */,
+			8AD7B87898CB2874559209E8 /* ForecastLabView.swift */,
+			793CEE4CB5764E9F622CBA2C /* ForecastLabViewModel.swift */,
+			78AFF82BBDD67EA3392E9BA4 /* ObservationEditorView.swift */,
+			B42DD8790B7E5A152BFEDC2B /* ObservationsView.swift */,
+			42C1BA34ECC982BB83DDFC16 /* RadarMapView.swift */,
+			2D3C4E8EC991EF020866B8B2 /* RadarTileOverlay.swift */,
+			10460C76078DB8AE37F64D5E /* RadarView.swift */,
+			A41C9045C5FB9B9524682934 /* RadarViewModel.swift */,
+			8CE61088B2D201771868C2DF /* MeteorologyDiagramView.swift */,
+			45F2D432BD187D845961491A /* ReferenceLibraryView.swift */,
+			4FCFACF324A728E00F08DBEE /* SatelliteView.swift */,
+			016DF8C1A321109281087F06 /* SatelliteViewModel.swift */,
+			6750EFE9721D91F292983C9C /* AlertDetailView.swift */,
+			469F2E8CFD11D07F7AF64A03 /* SevereWeatherView.swift */,
+			FE402112C83E496BA91ADC6B /* SevereWeatherViewModel.swift */,
+			3E398C7B6AA93E5A96399660 /* OfflineReferenceLoader.swift */,
+			0212BEE16919244E7B02C2EB /* WeatherRadioView.swift */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		39F60EAE9A994A720B8B4990 /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			BC538B3E43C9508994A3E099 /* StormScopeWidgets.swift */,
+			8CD843DA102DF1FC2D80DD9D /* WidgetModels.swift */,
+			1CA9D0E09FA0D734458804E1 /* AlertModels.swift */,
+			EE2FB442F156964373B22AD3 /* WeatherModels.swift */,
+			05FEF695E4E8562E29ED5500 /* DataFreshness.swift */,
+			A002CD6BF1BBB2D616366255 /* UnitConverter.swift */,
+			477F09E1FD5F0E81EBD2BDCF /* DateFormatters.swift */,
+			6F3C5E9E9CD6D751F344B26D /* WidgetSnapshotStore.swift */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		FEF7E0117B40E71C0A3805EE /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			BC93AF94F2664057DAB054D2 /* MeteorologyCalculationsTests.swift */,
+			BCBE46607853B04D2711C1AA /* ParsingAndModelsTests.swift */,
+			022415BD5BB6AF4FD59A20FC /* PersistenceAndCachingTests.swift */,
+			39ECA01D86E95CA6BB741543 /* UnitConverterTests.swift */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+		683715FF397F8614BC3C14F8 /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			DCC8E8F78EBAAC0347CE320F /* StormScopeUITests.swift */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		40EF1D8115C5AECB71440D9A = { isa = PBXTargetDependency; target = 9299142FED25F9ACED5850B7; targetProxy = 8E734AC5BD5C12AC89882654; };
+		B89757025F23FA7541CFE2F7 = { isa = PBXTargetDependency; target = 54B75C78F7086ED39D540D99; targetProxy = 9F00EA4ECA6166AF4173A33C; };
+		80A876DF8F1AE296227DA65B = { isa = PBXTargetDependency; target = 54B75C78F7086ED39D540D99; targetProxy = 36C819C4CD75CF8F4AC33102; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		265E2A20AB15AD166ACD5C81 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SWIFT_VERSION = 5.10;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			MARKETING_VERSION = 1.0.0;
+			CURRENT_PROJECT_VERSION = 1;
+			CODE_SIGN_STYLE = Automatic;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			SDKROOT = iphoneos;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			ENABLE_TESTABILITY = YES;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+		}; name = Debug; };
+		2B0CAC7B359C4C0E32D632F6 /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SWIFT_VERSION = 5.10;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			MARKETING_VERSION = 1.0.0;
+			CURRENT_PROJECT_VERSION = 1;
+			CODE_SIGN_STYLE = Automatic;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			SDKROOT = iphoneos;
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			SWIFT_COMPILATION_MODE = wholemodule;
+		}; name = Release; };
+		5F26CDDF7ED7D79396935978 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			INFOPLIST_FILE = Resources/Info.plist;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+		}; name = Debug; };
+		8202892A54E9186A9E203DFD /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			INFOPLIST_FILE = Resources/Info.plist;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+		}; name = Release; };
+		10E9ED062F2C2E73236A40A7 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.widgets;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			INFOPLIST_FILE = Resources/WidgetInfo.plist;
+			SKIP_INSTALL = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) STORMSCOPE_WIDGET_EXTENSION";
+		}; name = Debug; };
+		06DD587DD20B70174094E75D /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.widgets;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			INFOPLIST_FILE = Resources/WidgetInfo.plist;
+			SKIP_INSTALL = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) STORMSCOPE_WIDGET_EXTENSION";
+		}; name = Release; };
+		E4B42E01F09D3C121620EA75 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			GENERATE_INFOPLIST_FILE = YES;
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StormScope.app/$(BUNDLE_EXECUTABLE_NAME)";
+		}; name = Debug; };
+		9AC292B5C650C0EFFDF521CF /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			GENERATE_INFOPLIST_FILE = YES;
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StormScope.app/$(BUNDLE_EXECUTABLE_NAME)";
+		}; name = Release; };
+		190EF9144B4F2EBBF2115391 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.uitests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			GENERATE_INFOPLIST_FILE = YES;
+			TEST_TARGET_NAME = StormScope;
+		}; name = Debug; };
+		A92C60CCAC2D6F7ADABE68A6 /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+			PRODUCT_BUNDLE_IDENTIFIER = com.stormscope.app.uitests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			GENERATE_INFOPLIST_FILE = YES;
+			TEST_TARGET_NAME = StormScope;
+		}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ADF5BB046D180DEDBD4ACB09 = { isa = XCConfigurationList; buildConfigurations = ( 265E2A20AB15AD166ACD5C81, 2B0CAC7B359C4C0E32D632F6, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BFB7885D76359168797C52CE = { isa = XCConfigurationList; buildConfigurations = ( 5F26CDDF7ED7D79396935978, 8202892A54E9186A9E203DFD, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		937ABCC0DCF2DC57C3418869 = { isa = XCConfigurationList; buildConfigurations = ( 10E9ED062F2C2E73236A40A7, 06DD587DD20B70174094E75D, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B167E46C790D5D26125A41B7 = { isa = XCConfigurationList; buildConfigurations = ( E4B42E01F09D3C121620EA75, 9AC292B5C650C0EFFDF521CF, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		8396528D935192C76A05240F = { isa = XCConfigurationList; buildConfigurations = ( 190EF9144B4F2EBBF2115391, A92C60CCAC2D6F7ADABE68A6, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 83215EF6B29E5ADEF5754AB4 /* Project object */;
+}

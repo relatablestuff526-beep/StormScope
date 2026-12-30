@@ -1,0 +1,593 @@
+{
+  "frequencies": [
+    {
+      "channel": 1,
+      "frequencyMHz": "162.400",
+      "notes": "Primary NWS Weather Radio VHF channel (Wx1).",
+      "exampleMichiganTransmitters": "WXL60 (Lansing area), WNG572 (portions of MI)"
+    },
+    {
+      "channel": 2,
+      "frequencyMHz": "162.425",
+      "notes": "Standard NWR VHF channel (Wx2).",
+      "exampleMichiganTransmitters": "KEC63 alternative coverage / neighboring zones"
+    },
+    {
+      "channel": 3,
+      "frequencyMHz": "162.450",
+      "notes": "Standard NWR VHF channel (Wx3).",
+      "exampleMichiganTransmitters": "WXL34 / regional Great Lakes transmitters"
+    },
+    {
+      "channel": 4,
+      "frequencyMHz": "162.475",
+      "notes": "Standard NWR VHF channel (Wx4).",
+      "exampleMichiganTransmitters": "WNG572 / Grand Rapids / North-Central MI relays"
+    },
+    {
+      "channel": 5,
+      "frequencyMHz": "162.500",
+      "notes": "Standard NWR VHF channel (Wx5).",
+      "exampleMichiganTransmitters": "WXM42 / WXL60 neighboring region"
+    },
+    {
+      "channel": 6,
+      "frequencyMHz": "162.525",
+      "notes": "Standard NWR VHF channel (Wx6).",
+      "exampleMichiganTransmitters": "WNG647 (Sandusky / Thumb area)"
+    },
+    {
+      "channel": 7,
+      "frequencyMHz": "162.550",
+      "notes": "Standard NWR VHF channel (Wx7) \u2014 primary Detroit transmitter.",
+      "exampleMichiganTransmitters": "KEC63 (Detroit/Southfield, MI \u2014 serves Wayne, Oakland, Macomb, Monroe)"
+    }
+  ],
+  "sameCodes": [
+    {
+      "code": "026163",
+      "countyName": "Wayne County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 (KEC63)"
+    },
+    {
+      "code": "026115",
+      "countyName": "Monroe County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 (KEC63) / 162.500 (WXL51)"
+    },
+    {
+      "code": "026125",
+      "countyName": "Oakland County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 (KEC63)"
+    },
+    {
+      "code": "026099",
+      "countyName": "Macomb County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 (KEC63)"
+    },
+    {
+      "code": "026161",
+      "countyName": "Washtenaw County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 (KEC63)"
+    },
+    {
+      "code": "026147",
+      "countyName": "St. Clair County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 / 162.525"
+    },
+    {
+      "code": "026093",
+      "countyName": "Livingston County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.550 / 162.400"
+    },
+    {
+      "code": "026049",
+      "countyName": "Genesee County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.475 / 162.400"
+    },
+    {
+      "code": "026087",
+      "countyName": "Lapeer County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.525 / 162.550"
+    },
+    {
+      "code": "026091",
+      "countyName": "Lenawee County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.500 / 162.400"
+    },
+    {
+      "code": "026145",
+      "countyName": "Saginaw County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.475"
+    },
+    {
+      "code": "026155",
+      "countyName": "Shiawassee County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.400"
+    },
+    {
+      "code": "026017",
+      "countyName": "Bay County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.475"
+    },
+    {
+      "code": "026111",
+      "countyName": "Midland County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.475"
+    },
+    {
+      "code": "026151",
+      "countyName": "Sanilac County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.525"
+    },
+    {
+      "code": "026157",
+      "countyName": "Tuscola County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.525"
+    },
+    {
+      "code": "026063",
+      "countyName": "Huron County",
+      "state": "MI",
+      "wfo": "DTX",
+      "recommendedFrequencyMHz": "162.525"
+    },
+    {
+      "code": "026081",
+      "countyName": "Kent County (Grand Rapids)",
+      "state": "MI",
+      "wfo": "GRR",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "026065",
+      "countyName": "Ingham County (Lansing)",
+      "state": "MI",
+      "wfo": "GRR",
+      "recommendedFrequencyMHz": "162.400"
+    },
+    {
+      "code": "026077",
+      "countyName": "Kalamazoo County",
+      "state": "MI",
+      "wfo": "GRR",
+      "recommendedFrequencyMHz": "162.475"
+    },
+    {
+      "code": "039095",
+      "countyName": "Lucas County (Toledo)",
+      "state": "OH",
+      "wfo": "CLE",
+      "recommendedFrequencyMHz": "162.500 (WXL51)"
+    },
+    {
+      "code": "039035",
+      "countyName": "Cuyahoga County (Cleveland)",
+      "state": "OH",
+      "wfo": "CLE",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "017031",
+      "countyName": "Cook County (Chicago)",
+      "state": "IL",
+      "wfo": "LOT",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "018097",
+      "countyName": "Marion County (Indianapolis)",
+      "state": "IN",
+      "wfo": "IND",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "040109",
+      "countyName": "Oklahoma County",
+      "state": "OK",
+      "wfo": "OUN",
+      "recommendedFrequencyMHz": "162.400"
+    },
+    {
+      "code": "048113",
+      "countyName": "Dallas County",
+      "state": "TX",
+      "wfo": "FWD",
+      "recommendedFrequencyMHz": "162.400"
+    },
+    {
+      "code": "012086",
+      "countyName": "Miami-Dade County",
+      "state": "FL",
+      "wfo": "MFL",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "008031",
+      "countyName": "Denver County",
+      "state": "CO",
+      "wfo": "BOU",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "006037",
+      "countyName": "Los Angeles County",
+      "state": "CA",
+      "wfo": "LOX",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "036061",
+      "countyName": "New York County",
+      "state": "NY",
+      "wfo": "OKX",
+      "recommendedFrequencyMHz": "162.550"
+    },
+    {
+      "code": "053033",
+      "countyName": "King County (Seattle)",
+      "state": "WA",
+      "wfo": "SEW",
+      "recommendedFrequencyMHz": "162.550"
+    }
+  ],
+  "easCodes": [
+    {
+      "code": "TOR",
+      "name": "Tornado Warning",
+      "category": "Warning",
+      "description": "A tornado has been sighted or indicated by weather radar. Take immediate shelter."
+    },
+    {
+      "code": "TOA",
+      "name": "Tornado Watch",
+      "category": "Watch",
+      "description": "Conditions are favorable for the development of tornadoes in and close to the watch area."
+    },
+    {
+      "code": "SVR",
+      "name": "Severe Thunderstorm Warning",
+      "category": "Warning",
+      "description": "Imminent or occurring storm producing hail \u2265 1.00\" and/or winds \u2265 58 mph (50 kt)."
+    },
+    {
+      "code": "SVA",
+      "name": "Severe Thunderstorm Watch",
+      "category": "Watch",
+      "description": "Conditions are favorable for severe thunderstorms."
+    },
+    {
+      "code": "FFW",
+      "name": "Flash Flood Warning",
+      "category": "Warning",
+      "description": "Rapid, life-threatening flooding is imminent or occurring."
+    },
+    {
+      "code": "FFA",
+      "name": "Flash Flood Watch",
+      "category": "Watch",
+      "description": "Conditions favor flash flooding within the watch area."
+    },
+    {
+      "code": "FLW",
+      "name": "Flood Warning",
+      "category": "Warning",
+      "description": "River, stream, or areal flooding is occurring or imminent."
+    },
+    {
+      "code": "WSW",
+      "name": "Winter Storm Warning",
+      "category": "Warning",
+      "description": "Heavy snow, sleet, or ice threatening life and property."
+    },
+    {
+      "code": "BZW",
+      "name": "Blizzard Warning",
+      "category": "Warning",
+      "description": "Sustained winds or frequent gusts \u2265 35 mph with falling/blowing snow reducing visibility to \u2264 1/4 mile for 3+ hours."
+    },
+    {
+      "code": "HWW",
+      "name": "High Wind Warning",
+      "category": "Warning",
+      "description": "Sustained winds \u2265 40 mph or gusts \u2265 58 mph (criteria vary slightly regionally)."
+    },
+    {
+      "code": "SMW",
+      "name": "Special Marine Warning",
+      "category": "Warning",
+      "description": "Sudden hazardous weather over coastal or Great Lakes waters."
+    },
+    {
+      "code": "SPS",
+      "name": "Special Weather Statement",
+      "category": "Statement",
+      "description": "Highlights sub-severe or noteworthy weather hazards."
+    },
+    {
+      "code": "RWT",
+      "name": "Required Weekly Test",
+      "category": "Test",
+      "description": "Routine weekly EAS/NOAA Weather Radio verification test (usually Wednesdays ~11 AM\u20131 PM local)."
+    },
+    {
+      "code": "RMT",
+      "name": "Required Monthly Test",
+      "category": "Test",
+      "description": "Monthly full-chain Emergency Alert System test."
+    },
+    {
+      "code": "CDW",
+      "name": "Civil Danger Warning",
+      "category": "Civil",
+      "description": "Non-weather event presenting immediate danger to life or property."
+    },
+    {
+      "code": "CEM",
+      "name": "Civil Emergency Message",
+      "category": "Civil",
+      "description": "Important emergency guidance issued by local authorities."
+    }
+  ],
+  "nwsOffices": [
+    {
+      "code": "DTX",
+      "name": "Detroit/Pontiac",
+      "cityState": "White Lake, MI",
+      "phone": "(248) 620-9804",
+      "coverageSummary": "17 SE Michigan counties including Wayne, Monroe, Oakland, Macomb, Washtenaw.",
+      "website": "https://www.weather.gov/dtx/"
+    },
+    {
+      "code": "GRR",
+      "name": "Grand Rapids",
+      "cityState": "Grand Rapids, MI",
+      "phone": "(616) 949-0643",
+      "coverageSummary": "West & Central Lower Michigan.",
+      "website": "https://www.weather.gov/grr/"
+    },
+    {
+      "code": "APX",
+      "name": "Gaylord",
+      "cityState": "Gaylord, MI",
+      "phone": "(989) 731-3384",
+      "coverageSummary": "Northern Lower & Eastern Upper Michigan.",
+      "website": "https://www.weather.gov/apx/"
+    },
+    {
+      "code": "MQT",
+      "name": "Marquette",
+      "cityState": "Negaunee, MI",
+      "phone": "(906) 475-5212",
+      "coverageSummary": "Western & Central Upper Peninsula of Michigan.",
+      "website": "https://www.weather.gov/mqt/"
+    },
+    {
+      "code": "IWX",
+      "name": "Northern Indiana",
+      "cityState": "North Webster, IN",
+      "phone": "(574) 834-1104",
+      "coverageSummary": "SW Michigan, Northern Indiana, NW Ohio.",
+      "website": "https://www.weather.gov/iwx/"
+    },
+    {
+      "code": "CLE",
+      "name": "Cleveland",
+      "cityState": "Cleveland, OH",
+      "phone": "(216) 416-2900",
+      "coverageSummary": "Northern Ohio (including Toledo) & NW Pennsylvania.",
+      "website": "https://www.weather.gov/cle/"
+    },
+    {
+      "code": "LOT",
+      "name": "Chicago",
+      "cityState": "Romeoville, IL",
+      "phone": "(815) 834-1435",
+      "coverageSummary": "NE Illinois & NW Indiana.",
+      "website": "https://www.weather.gov/lot/"
+    },
+    {
+      "code": "OUN",
+      "name": "Norman",
+      "cityState": "Norman, OK",
+      "phone": "(405) 325-3816",
+      "coverageSummary": "Central & Western Oklahoma, Western North Texas.",
+      "website": "https://www.weather.gov/oun/"
+    },
+    {
+      "code": "FWD",
+      "name": "Fort Worth/Dallas",
+      "cityState": "Fort Worth, TX",
+      "phone": "(817) 429-2631",
+      "coverageSummary": "North & Central Texas.",
+      "website": "https://www.weather.gov/fwd/"
+    },
+    {
+      "code": "BOU",
+      "name": "Denver/Boulder",
+      "cityState": "Boulder, CO",
+      "phone": "(303) 494-4221",
+      "coverageSummary": "Front Range & NE Colorado.",
+      "website": "https://www.weather.gov/bou/"
+    },
+    {
+      "code": "OKX",
+      "name": "New York",
+      "cityState": "Upton, NY",
+      "phone": "(631) 924-0517",
+      "coverageSummary": "NYC metro, Long Island, Lower Hudson Valley, SW CT.",
+      "website": "https://www.weather.gov/okx/"
+    },
+    {
+      "code": "MFL",
+      "name": "Miami",
+      "cityState": "Miami, FL",
+      "phone": "(305) 229-4522",
+      "coverageSummary": "South Florida.",
+      "website": "https://www.weather.gov/mfl/"
+    },
+    {
+      "code": "SEW",
+      "name": "Seattle",
+      "cityState": "Seattle, WA",
+      "phone": "(206) 526-6087",
+      "coverageSummary": "Western Washington.",
+      "website": "https://www.weather.gov/sew/"
+    },
+    {
+      "code": "LOX",
+      "name": "Los Angeles/Oxnard",
+      "cityState": "Oxnard, CA",
+      "phone": "(805) 988-6610",
+      "coverageSummary": "Southern California coastal & mountain regions.",
+      "website": "https://www.weather.gov/lox/"
+    }
+  ],
+  "terminology": [
+    {
+      "term": "Watch",
+      "category": "Alert Level",
+      "definition": "Atmospheric ingredients are favorable for hazardous weather across a broad area over the next several hours. Review plans and monitor updates."
+    },
+    {
+      "term": "Warning",
+      "category": "Alert Level",
+      "definition": "Hazardous weather is occurring, imminent, or has a very high probability of occurrence. Take immediate protective action."
+    },
+    {
+      "term": "Advisory",
+      "category": "Alert Level",
+      "definition": "Less severe weather that causes significant inconvenience or localized hazard (e.g., slippery roads). Exercise caution."
+    },
+    {
+      "term": "Statement",
+      "category": "Alert Level",
+      "definition": "Provides detailed situational awareness on sub-severe or developing weather (e.g., Special Weather Statement)."
+    },
+    {
+      "term": "SAME Code",
+      "category": "Radio/EAS",
+      "definition": "Specific Area Message Encoding \u2014 a 6-digit FIPS-based code (0 + 2-digit state + 3-digit county) enabling NOAA radios to alarm only for chosen counties."
+    },
+    {
+      "term": "WEA (Wireless Emergency Alerts)",
+      "category": "Public Alerting",
+      "definition": "Cell-broadcast emergency alerts delivered directly by mobile carriers to compatible phones without requiring an app, subscription, or cellular data."
+    },
+    {
+      "term": "PDS (Particularly Dangerous Situation)",
+      "category": "Enhanced Tag",
+      "definition": "Rare NWS tag appended to tornado watches or severe warnings signaling exceptionally high risk of life-threatening impacts."
+    },
+    {
+      "term": "Tornado Emergency",
+      "category": "Enhanced Tag",
+      "definition": "Highest tier NWS tornado warning issued when a confirmed violent tornado poses an imminent threat to densely populated areas."
+    },
+    {
+      "term": "Flash Flood Emergency",
+      "category": "Enhanced Tag",
+      "definition": "Rare highest-tier warning for catastrophic, life-threatening flash flooding causing ongoing rescues or imminent peril."
+    },
+    {
+      "term": "Observed vs. Radar-Indicated",
+      "category": "Warning Basis",
+      "definition": "'Radar-Indicated' means Doppler velocity/reflectivity suggests threat; 'Observed' means confirmed by spotter, law enforcement, or imagery."
+    },
+    {
+      "term": "CWA (County Warning Area)",
+      "category": "NWS Operations",
+      "definition": "Geographic counties assigned to a specific NWS Weather Forecast Office (e.g., DTX covers 17 SE Michigan counties)."
+    },
+    {
+      "term": "AFD (Area Forecast Discussion)",
+      "category": "NWS Product",
+      "definition": "Plain-text technical briefing written by NWS meteorologists explaining synoptic reasoning, model spread, and forecast uncertainty."
+    }
+  ],
+  "preparedness": [
+    {
+      "title": "Tornado Safety",
+      "sfSymbol": "tornado",
+      "summary": "Move to the lowest level, small interior room away from windows.",
+      "actionSteps": [
+        "Basement or storm cellar is best; otherwise interior hallway/bathroom on ground floor.",
+        "Put as many walls as possible between you and the outside.",
+        "Cover head/neck with thick pillows, helmet, or sturdy furniture.",
+        "If in a mobile home, move to a pre-identified sturdy building before storms arrive."
+      ]
+    },
+    {
+      "title": "Flash Flood Safety",
+      "sfSymbol": "water.waves",
+      "summary": "Turn Around, Don't Drown \u2014 avoid flooded roads on foot or by vehicle.",
+      "actionSteps": [
+        "Just 6 inches of fast-moving water can knock down an adult; 12 inches can carry away a small car.",
+        "Move immediately to higher ground if waters rise near creeks or underpasses.",
+        "Never bypass road-closed barricades."
+      ]
+    },
+    {
+      "title": "Severe Thunderstorm & Lightning",
+      "sfSymbol": "cloud.bolt.rain.fill",
+      "summary": "When thunder roars, go indoors.",
+      "actionSteps": [
+        "Move into an enclosed building or hard-topped metal vehicle.",
+        "Avoid plumbing, corded phones, windows, and open garages for 30 minutes after the last thunder.",
+        "Secure loose outdoor items ahead of strong gusts."
+      ]
+    },
+    {
+      "title": "Winter Storm & Extreme Cold",
+      "sfSymbol": "snowflake",
+      "summary": "Prepare backup heat, vehicle kit, and limit exposure.",
+      "actionSteps": [
+        "Layer loose insulating clothing and cover extremities to prevent frostbite.",
+        "Never run portable generators indoors or near open windows/vents (carbon monoxide risk).",
+        "Keep extra blankets, water, charger, flashlight, and traction aid in vehicles."
+      ]
+    },
+    {
+      "title": "Programming a NOAA Weather Radio",
+      "sfSymbol": "radio.fill",
+      "summary": "Step-by-step reference for external 162 MHz SAME radios.",
+      "actionSteps": [
+        "Select your strongest local frequency (e.g., 162.550 MHz KEC63 for Detroit/Wayne/Monroe/Oakland/Macomb).",
+        "Set Alert Mode to SAME/County instead of All Counties.",
+        "Enter your 6-digit SAME codes (e.g., Wayne 026163, Monroe 026115, Oakland 026125, Macomb 026099).",
+        "Install fresh AA backup batteries and run the test tone check weekly."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Documented Limitations & Legitimate Alternatives
+
+StormScope never fabricates weather values, radar echoes, alerts, confidence percentages, or hardware capabilities. Where free public APIs or iOS hardware impose real constraints, the app uses a legitimate alternative and labels it transparently:
+
+1. **Doppler Base Velocity (SRM) & Dual-Pol (CC / ZDR) Radar:** Not served as lightweight unauthenticated XYZ web tiles by NWS/IEM without a dedicated binary NEXRAD Level-II/III decoding server. **Alternative:** IEM NEXRAD Base (N0Q) 5-min loops, NOAA MRMS Base/Composite WMS, RainViewer global composite, Q2 1h/24h precip accumulation, and an explicitly tagged `EST` 850/500 hPa synoptic steering arrow.
+2. **NOAA MRMS Multi-Frame Loops:** Public OpenGeo WMS exposes latest snapshots only. **Alternative:** Animated loops run on IEM N0Q and RainViewer frames.
+3. **RainViewer Nowcast:** Free tier JSON returned 13 past frames and 0 nowcast frames during verification (`2026-12-30`). **Alternative:** App handles `nowcast` gracefully when present and never invents future radar frames.
+4. **Rawinsonde Skew-T / Full Hodograph Soundings:** Official balloon soundings occur only twice daily (00Z/12Z) at sparse sites (e.g., DTX White Lake). **Alternative:** Live hourly Open-Meteo model-derived upper-air profile (`925/850/700/500/250 hPa`, CAPE, CIN, LI, freezing level) with explicitly tagged `EST` bulk shear and 3-level SRH proxy.
+5. **NOAA Weather Radio VHF Reception & EAS/SAME Transmission:** iPhones lack a 162 MHz VHF tuner and cannot transmit EAS/SAME tones. **Alternative:** Complete offline reference for all 7 NWR frequencies, SAME codes, EAS event codes, WFO directory, and external radio programming steps.
+6. **Automatic SKYWARN Report Submission:** NWS has no open unauthenticated REST submission endpoint for consumer apps. **Alternative:** Local SwiftData observation journal with CSV/JSON/TXT `ShareLink` export plus verified NWS DTX phone/web/mPING links.
+7. **Critical Alerts Bypass Entitlement:** Apple requires explicit approval for Critical Alerts overriding Silent/Do Not Disturb. **Alternative:** Standard local notifications based strictly on official NWS CAP alerts + explicit WEA/NOAA Weather Radio disclaimers.
+8. **Unsigned Device IPAs & App Groups:** Standard iOS devices refuse unsigned `.ipa` installs, and App Groups require a signing team. **Alternative:** Zero-signing iOS Simulator builds work out of the box with `UserDefaults.standard` fallback in `WidgetSnapshotStore`.

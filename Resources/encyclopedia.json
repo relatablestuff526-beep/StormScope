@@ -1,0 +1,933 @@
+{
+  "articles": [
+    {
+      "id": "atmospheric-layers",
+      "title": "Atmospheric Layers",
+      "category": "Fundamentals",
+      "readMinutes": 4,
+      "sfSymbol": "square.3.layers.3d",
+      "summary": "Vertical thermal structure from the troposphere up through the thermosphere.",
+      "diagram": "atmosphericLayers",
+      "sections": [
+        {
+          "heading": "Troposphere (0\u201312 km)",
+          "body": "Contains ~80% of atmospheric mass and virtually all weather phenomena. Temperature normally decreases with height at roughly 6.5 \u00b0C/km. The tropopause acts as a lid on most thunderstorms, though strong updrafts can briefly overshoot into the lower stratosphere."
+        },
+        {
+          "heading": "Stratosphere (12\u201350 km)",
+          "body": "Ozone absorption of solar UV radiation warms the stratosphere with height, creating strong vertical stability. Commercial jets often cruise near the lower stratosphere to avoid convective turbulence."
+        },
+        {
+          "heading": "Mesosphere & Thermosphere",
+          "body": "The mesosphere (50\u201385 km) cools to the coldest temperatures in Earth's atmosphere (~-90 \u00b0C), where meteors burn up. Above 85 km, the thermosphere warms dramatically under extreme solar radiation and hosts the aurora borealis."
+        }
+      ],
+      "keyTakeaways": [
+        "Virtually all weather occurs in the troposphere.",
+        "Temperature profile reversals define layer boundaries.",
+        "Tropopause height is higher near the equator (~16 km) and lower near poles (~8 km)."
+      ]
+    },
+    {
+      "id": "cloud-types",
+      "title": "Cloud Types & Genera",
+      "category": "Observations",
+      "readMinutes": 5,
+      "sfSymbol": "cloud.fill",
+      "summary": "How WMO classifies clouds by altitude, shape, and convective development.",
+      "diagram": "cloudAltitudes",
+      "sections": [
+        {
+          "heading": "High Clouds (> 6 km / 20,000 ft)",
+          "body": "Cirrus, cirrostratus, and cirrocumulus are composed almost entirely of ice crystals. Advancing cirrostratus producing a 22\u00b0 solar/lunar halo frequently signals an approaching warm front 12\u201324 hours away."
+        },
+        {
+          "heading": "Middle Clouds (2\u20136 km)",
+          "body": "Altostratus and altocumulus mix supercooled water droplets and ice. Altocumulus castellanus (turreted tops) in the morning reveals mid-level instability that can support afternoon thunderstorms."
+        },
+        {
+          "heading": "Low & Vertically Developing Clouds",
+          "body": "Stratus, stratocumulus, and nimbostratus dominate low levels. Cumulus humilis signals fair weather, while towering cumulus (TCU) and cumulonimbus (Cb) span the entire troposphere."
+        }
+      ],
+      "keyTakeaways": [
+        "Nimbo- or -nimbus denotes active precipitation.",
+        "Alto- signifies mid-level; Cirro- signifies high ice clouds.",
+        "Anvil-topped cumulonimbus marks mature thunderstorms."
+      ]
+    },
+    {
+      "id": "weather-fronts",
+      "title": "Weather Fronts",
+      "category": "Synoptic",
+      "readMinutes": 4,
+      "sfSymbol": "arrow.left.and.right.circle",
+      "summary": "Transition zones separating air masses of contrasting density, temperature, and moisture.",
+      "diagram": "weatherFronts",
+      "sections": [
+        {
+          "heading": "Cold Fronts",
+          "body": "Dense cold air wedges rapidly beneath warmer air, forcing steep lifting along a narrow band. Winds often veer sharply (e.g., SW to NW), dew points drop, and pressure rises briskly after passage."
+        },
+        {
+          "heading": "Warm Fronts",
+          "body": "Lighter warm air glides gradually over retreating cool air along a gentle slope. Expect thickening high-to-low cloud decks, steady stratiform rain or wintry mix, followed by rising humidity and southerly winds."
+        },
+        {
+          "heading": "Occluded & Stationary Fronts",
+          "body": "An occluded front forms when a faster cold front overtakes a warm front, lifting warm air aloft near a mature cyclone's core. Stationary fronts stall parallel to upper winds, raising multi-day heavy rainfall risk."
+        }
+      ],
+      "keyTakeaways": [
+        "Cold fronts typically trigger narrow, fast-moving convective lines.",
+        "Warm fronts produce broad ahead-of-front precipitation.",
+        "Stationary fronts drive prolonged flooding setups."
+      ]
+    },
+    {
+      "id": "air-masses",
+      "title": "Air Masses",
+      "category": "Synoptic",
+      "readMinutes": 3,
+      "sfSymbol": "globe.americas.fill",
+      "summary": "Large bodies of air with horizontally uniform temperature and moisture characteristics.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Classification System",
+          "body": "Two-letter codes combine moisture source \u2014 maritime (m, moist) or continental (c, dry) \u2014 with thermal source: tropical (T), polar (P), or arctic (A)."
+        },
+        {
+          "heading": "Great Lakes Influence",
+          "body": "Southeast Michigan regularly sees continental polar (cP) outbreaks bringing crisp dry cold in winter and maritime tropical (mT) surges from the Gulf of Mexico fueling humid summer storms."
+        }
+      ],
+      "keyTakeaways": [
+        "mT air provides moisture/instability for severe convection.",
+        "cP/cA outbreaks over warm lakes trigger lake-effect snow.",
+        "cT ('elevated mixed layer') caps and steepens mid-level lapse rates."
+      ]
+    },
+    {
+      "id": "jet-streams",
+      "title": "Jet Streams",
+      "category": "Synoptic",
+      "readMinutes": 4,
+      "sfSymbol": "wind",
+      "summary": "High-altitude ribbons of fast winds steering storms and generating vertical lift.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Thermal Wind Balance",
+          "body": "Strong horizontal temperature contrasts across mid-latitudes create sharp pressure gradients aloft, concentrating winds above 100 kt near 250\u2013300 hPa (~9\u201312 km)."
+        },
+        {
+          "heading": "Jet Streak Quadrants",
+          "body": "Right-entrance and left-exit quadrants of straight jet streaks promote upper-level divergence, drawing surface air upward and intensifying mid-latitude cyclones and severe weather."
+        }
+      ],
+      "keyTakeaways": [
+        "Jet streams typically sit around 250\u2013300 hPa.",
+        "Troughs encourage ascent downstream; ridges promote sinking air.",
+        "Jet streak coupling enhances severe storm potential."
+      ]
+    },
+    {
+      "id": "pressure-systems",
+      "title": "High & Low Pressure Systems",
+      "category": "Synoptic",
+      "readMinutes": 3,
+      "sfSymbol": "gauge.with.dots.needle.33percent",
+      "summary": "How Coriolis deflection turns pressure differences into spinning cyclones and anticyclones.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Cyclones (Low Pressure)",
+          "body": "Surface air converges toward low pressure, spins counter-clockwise in the Northern Hemisphere, and rises \u2014 cooling adiabatically to form clouds and precipitation."
+        },
+        {
+          "heading": "Anticyclones (High Pressure)",
+          "body": "Air descends, warms by compression, suppresses clouds, and flows outward clockwise at the surface. Rapid pressure drops (> 1.5\u20132 hPa/3hr) warn of approaching storms."
+        }
+      ],
+      "keyTakeaways": [
+        "Low = rising air & clouds (CCW in NH).",
+        "High = sinking air & clearing skies (CW in NH).",
+        "Pressure tendency matters as much as absolute pressure."
+      ]
+    },
+    {
+      "id": "thunderstorm-development",
+      "title": "Thunderstorm Development",
+      "category": "Severe Weather",
+      "readMinutes": 4,
+      "sfSymbol": "cloud.bolt.fill",
+      "summary": "The three-stage lifecycle of ordinary convective cells and essential ingredients.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Towering Cumulus, Mature, Dissipating",
+          "body": "Warm buoyant parcels rise through the updraft (cumulus stage). Rain/hail drag down air, forming a cold downdraft alongside the updraft (mature stage \u2014 peak lightning/gusts). Eventually the cold outflow undercuts the updraft (dissipating stage)."
+        },
+        {
+          "heading": "Core Ingredients (MI&L)",
+          "body": "Moisture (low-level dew point), Instability (positive CAPE), and Lift (front, outflow, sea/lake breeze). Adding vertical wind Shear transforms pulse storms into organized severe modes."
+        }
+      ],
+      "keyTakeaways": [
+        "Ordinary storms last 30\u201360 minutes because outflow cuts off inflow.",
+        "Lake breeze boundaries around Lake Erie often trigger SE Michigan cells.",
+        "Shear separates updrafts from downdrafts."
+      ]
+    },
+    {
+      "id": "supercells",
+      "title": "Supercell Thunderstorms",
+      "category": "Severe Weather",
+      "readMinutes": 6,
+      "sfSymbol": "hurricane",
+      "summary": "Rotating, long-lived thunderstorms responsible for most significant tornadoes and giant hail.",
+      "diagram": "supercellStructure",
+      "sections": [
+        {
+          "heading": "Rotating Updraft (Mesocyclone)",
+          "body": "Deep-layer vertical wind shear tilts horizontal spin vertically into a persistent rotating updraft spanning 2\u201310 km in width. Right-moving supercells thrive in clockwise-curving hodographs."
+        },
+        {
+          "heading": "Classic, HP & LP Types",
+          "body": "Classic supercells show clear hook echoes and wall clouds. High-Precipitation (HP) supercells wrap heavy rain around the mesocyclone, obscuring tornadoes. Low-Precipitation (LP) supercells form in drier air with dramatic sculpted bases and giant hail."
+        }
+      ],
+      "keyTakeaways": [
+        "0\u20136 km bulk shear \u2265 35\u201340 kt strongly favors supercells.",
+        "Rear-flank downdraft (RFD) helps wrap rotation toward the ground.",
+        "Hook echo & tight velocity couplet are classic radar signatures."
+      ]
+    },
+    {
+      "id": "squall-lines",
+      "title": "Squall Lines & QLCS",
+      "category": "Severe Weather",
+      "readMinutes": 4,
+      "sfSymbol": "line.3.horizontal",
+      "summary": "Quasi-Linear Convective Systems producing sweeping damaging winds and brief tornadoes.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Cold Pool Balance",
+          "body": "As adjacent storms merge, their rain-cooled outflow forms a continuous gust front that continuously lifts warm air ahead of the line. Bow echoes appear where strong rear-inflow jets surge forward."
+        },
+        {
+          "heading": "Embedded QLCS Tornadoes",
+          "body": "Brief, often low-visibility spin-up tornadoes can form quickly along surging segments where low-level shear vectors point nearly perpendicular to the line."
+        }
+      ],
+      "keyTakeaways": [
+        "Bow echoes signal concentrated straight-line wind damage.",
+        "Derechos are widespread, long-lived windstorms from bow echo complexes.",
+        "QLCS tornadoes give shorter radar lead times."
+      ]
+    },
+    {
+      "id": "mesocyclones",
+      "title": "Mesocyclones",
+      "category": "Severe Weather",
+      "readMinutes": 4,
+      "sfSymbol": "arrow.triangle.2.circlepath",
+      "summary": "Storm-scale rotating updraft columns detected via Doppler radial velocity.",
+      "diagram": "supercellStructure",
+      "sections": [
+        {
+          "heading": "Formation Physics",
+          "body": "Speed and directional wind shear generate horizontal streamwise vorticity near the surface. When drawn into an intense updraft, that vorticity tilts vertical and stretches, accelerating rotation like a figure skater pulling in their arms."
+        },
+        {
+          "heading": "Radar Identification",
+          "body": "Look for inbound (green) adjacent to outbound (red) velocity pixels forming a sharp couplet, ideally aligned with a Bounded Weak Echo Region (BWER) and hook appendage."
+        }
+      ],
+      "keyTakeaways": [
+        "Not every mesocyclone produces a tornado.",
+        "Mid-level rotation sustains hail and longevity.",
+        "Low-level (<1 km) rotation tightly correlates with tornado risk."
+      ]
+    },
+    {
+      "id": "tornadoes",
+      "title": "Tornadoes & EF Scale",
+      "category": "Severe Weather",
+      "readMinutes": 5,
+      "sfSymbol": "tornado",
+      "summary": "Violently rotating columns of air in contact with the ground and the Enhanced Fujita damage scale.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Enhanced Fujita (EF) Scale",
+          "body": "Ratings are assigned strictly post-storm via engineering damage indicators (not raw radar velocity alone): EF0 (65\u201385 mph), EF1 (86\u2013110), EF2 (111\u2013135), EF3 (136\u2013165), EF4 (166\u2013200), EF5 (>200 mph)."
+        },
+        {
+          "heading": "Key Ingredients",
+          "body": "High low-level storm-relative helicity (SRH), strong 0\u20131 km shear, low LCL cloud bases (< 1000 m), and sufficient low-level CAPE enable downward intensification of vortex stretching."
+        }
+      ],
+      "keyTakeaways": [
+        "Radar debris balls (low correlation coefficient CC) confirm ground damage.",
+        "Low LCL heights prevent outflow from cooling too much to reach the ground.",
+        "EF ratings measure structural damage."
+      ]
+    },
+    {
+      "id": "hail",
+      "title": "Hail Development",
+      "category": "Severe Weather",
+      "readMinutes": 4,
+      "sfSymbol": "cloud.hail.fill",
+      "summary": "How supercooled liquid water and vigorous updrafts build layered ice stones.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Growth Regimes",
+          "body": "Hail embryos cycle inside strong updrafts between -10 \u00b0C and -30 \u00b0C. Dry growth traps air bubbles (milky white rings); wet growth melts a smooth outer film that freezes clear."
+        },
+        {
+          "heading": "Severe Criterion",
+          "body": "NWS defines severe hail at 1.00 inch (quarter size). Hail \u2265 2.00 inches ('significant severe') typically demands intense CAPE and supercell updraft speeds exceeding 60\u201380 mph."
+        }
+      ],
+      "keyTakeaways": [
+        "Updraft speed dictates maximum suspended stone size.",
+        "Three-body scatter spike ('hail flare') indicates giant hail on radar.",
+        "Steep mid-level lapse rates amplify updraft acceleration."
+      ]
+    },
+    {
+      "id": "lightning",
+      "title": "Lightning Physics",
+      "category": "Severe Weather",
+      "readMinutes": 3,
+      "sfSymbol": "bolt.fill",
+      "summary": "Charge separation in mixed-phase clouds and electrical discharge safety.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Charge Separation",
+          "body": "Collisions between graupel (soft hail) and small ice crystals in the presence of supercooled liquid water transfer negative charge downward and positive charge to the upper anvil."
+        },
+        {
+          "heading": "Thunder & Flash-to-Bang",
+          "body": "Lightning heats air to ~30,000 K instantly, expanding it supersonically into thunder. Sound travels ~1 mile every 5 seconds \u2014 seek shelter indoors if thunder is audible."
+        }
+      ],
+      "keyTakeaways": [
+        "Positive CG strikes from the anvil can travel miles away from rain ('bolt from the blue').",
+        "Wait 30 minutes after the final thunderclap before resuming outdoor activity.",
+        "Lightning kills roughly as many people as tornadoes in an average US decade."
+      ]
+    },
+    {
+      "id": "flooding",
+      "title": "Flash & River Flooding",
+      "category": "Hazards",
+      "readMinutes": 4,
+      "sfSymbol": "water.waves",
+      "summary": "Atmospheric efficiency, training storms, urban runoff, and hydrological response.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Flash Flooding Ingredients",
+          "body": "High precipitable water (PWAT), deep warm-cloud depth enabling collision-coalescence, slow storm motion, and 'training' (repeated cells passing over the same corridor)."
+        },
+        {
+          "heading": "Urban & Downriver Impacts",
+          "body": "Impervious concrete surfaces in metro Wayne County accelerate runoff rapidly into underpasses and creeks, turning heavy 2\"/hr downpours into immediate road hazards."
+        }
+      ],
+      "keyTakeaways": [
+        "Flash floods develop in minutes to under 6 hours.",
+        "Never drive into water of unknown depth \u2014 roadbeds may be washed out.",
+        "Training storms are deadlier than brief heavy cells."
+      ]
+    },
+    {
+      "id": "winter-storms",
+      "title": "Winter Storms & Blizzards",
+      "category": "Winter",
+      "readMinutes": 4,
+      "sfSymbol": "snowflake",
+      "summary": "Extratropical snow bands, deformation zones, and official blizzard criteria.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Snow Growth & Ratios",
+          "body": "The Dendritic Growth Zone (-12 \u00b0C to -18 \u00b0C) produces fluffy high-ratio snowflakes (15:1\u201320:1). Wetter storms near 0 \u00b0C produce dense, heavy 6:1\u20138:1 snow."
+        },
+        {
+          "heading": "Blizzard Definition",
+          "body": "A blizzard requires sustained winds or frequent gusts \u2265 35 mph and falling or blowing snow reducing visibility to 1/4 mile or less for at least 3 consecutive hours \u2014 temperature is not part of the official definition."
+        }
+      ],
+      "keyTakeaways": [
+        "Blizzard is a wind-and-visibility standard, not a snowfall total.",
+        "Frontogenetic banding creates narrow corridors of 2\"/hr snow.",
+        "Cold air aloft + Gulf moisture drives major Midwest cyclones."
+      ]
+    },
+    {
+      "id": "lake-effect-snow",
+      "title": "Lake-Effect Snow",
+      "category": "Winter",
+      "readMinutes": 4,
+      "sfSymbol": "wind.snow",
+      "summary": "Mesoscale snow squalls fueled by cold air streaming over relatively warm Great Lakes.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "The 13 \u00b0C Rule",
+          "body": "When 850 hPa temperatures sit at least 13 \u00b0C colder than lake water surface temperatures, intense latent and sensible heat fluxes trigger buoyant cloud streets over the water."
+        },
+        {
+          "heading": "Fetch, Shear & Bands",
+          "body": "Long over-water fetch and aligned unidirectional winds concentrate heavy snow into narrow single bands delivering 2\u20134\"/hr, while shifting winds spread lighter multi-bands."
+        }
+      ],
+      "keyTakeaways": [
+        "\u0394T (Lake Surface \u2212 850 hPa) \u2265 13 \u00b0C initiates convection.",
+        "Strong directional shear tears bands apart.",
+        "Ice cover rapidly shuts off the moisture engine."
+      ]
+    },
+    {
+      "id": "freezing-rain",
+      "title": "Freezing Rain & Sleet",
+      "category": "Winter",
+      "readMinutes": 3,
+      "sfSymbol": "cloud.sleet.fill",
+      "summary": "How subtle warm noses aloft determine rain, freezing rain, sleet, or snow.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "The Vertical Temperature Profile",
+          "body": "All four winter precipitation types often begin as snow aloft. If a shallow warm layer (> 0 \u00b0C) melts snowflakes and a thin sub-freezing surface layer cannot refreeze droplets before impact, freezing rain coats everything in glaze. Deeper cold layers refreeze drops mid-air into bouncing sleet pellets."
+        }
+      ],
+      "keyTakeaways": [
+        "Even 0.10\"\u20130.25\" of radial ice creates hazardous travel and limb breakage.",
+        "Sleet bounces; freezing rain freezes clear on contact.",
+        "Elevated bridges freeze first."
+      ]
+    },
+    {
+      "id": "atmospheric-rivers",
+      "title": "Atmospheric Rivers",
+      "category": "Global Systems",
+      "readMinutes": 3,
+      "sfSymbol": "humidity.fill",
+      "summary": "Narrow corridors of intense water vapor transport driving major coastal rain and mountain snow.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Integrated Vapor Transport",
+          "body": "Atmospheric rivers span 250\u2013500 miles wide yet carry water vapor equivalent to many times the flow of the Mississippi River. Orographic lifting over coastal ranges wrings out multi-day extreme precipitation."
+        }
+      ],
+      "keyTakeaways": [
+        "Rated AR1 (beneficial) through AR5 (exceptional/hazardous).",
+        "Supply a large share of Western US annual water \u2014 plus flood risk.",
+        "Best spotted via Total Precipitable Water & Water Vapor satellite bands."
+      ]
+    },
+    {
+      "id": "tropical-cyclones",
+      "title": "Tropical Cyclones",
+      "category": "Global Systems",
+      "readMinutes": 5,
+      "sfSymbol": "tropicalstorm",
+      "summary": "Warm-core heat engines drawing energy from warm ocean waters.",
+      "diagram": "tropicalCyclone",
+      "sections": [
+        {
+          "heading": "Energy & Structure",
+          "body": "Unlike mid-latitude cyclones fueled by temperature gradients, tropical cyclones extract latent heat from oceans \u2265 26.5 \u00b0C. Low vertical wind shear preserves a symmetric eyewall surrounded by spiral rainbands."
+        },
+        {
+          "heading": "Saffir-Simpson & Hazards",
+          "body": "Wind categories (Cat 1: 74\u201395 mph up to Cat 5: \u2265 157 mph) omit storm surge and inland flooding \u2014 historically the deadliest tropical cyclone impacts."
+        }
+      ],
+      "keyTakeaways": [
+        "Warm-core system with calm sinking eye.",
+        "Strong shear weakens and tilts tropical vortices.",
+        "Storm surge and inland freshwater rain kill more people than winds."
+      ]
+    },
+    {
+      "id": "radar-meteorology",
+      "title": "Radar Meteorology",
+      "category": "Remote Sensing",
+      "readMinutes": 5,
+      "sfSymbol": "dot.radiowaves.left.and.right",
+      "summary": "Understanding dBZ reflectivity, dual-polarization, beam height, and Earth curvature.",
+      "diagram": "radarBeamCurvature",
+      "sections": [
+        {
+          "heading": "Reflectivity (dBZ)",
+          "body": "WSR-88D NEXRAD transmits S-band microwave pulses and measures returned power logarithmically in dBZ. Roughly 20\u201330 dBZ is light rain; 45\u201355 dBZ heavy rain; 60+ dBZ strongly suggests hail."
+        },
+        {
+          "heading": "Earth Curvature & Overshooting",
+          "body": "Even at the lowest 0.5\u00b0 tilt, radar beams climb steeply with distance due to Earth curvature. At 120 miles from KDTX, the beam sits thousands of feet aloft \u2014 low-level lake-effect snow or shallow rotation can pass completely underneath."
+        }
+      ],
+      "keyTakeaways": [
+        "Bright banding occurs when melting snowflakes coat with liquid water.",
+        "Base reflectivity shows lowest tilt; Composite shows max echo across all tilts.",
+        "Velocity requires pairing with reflectivity and altitude awareness."
+      ]
+    },
+    {
+      "id": "satellite-meteorology",
+      "title": "Satellite Meteorology",
+      "category": "Remote Sensing",
+      "readMinutes": 4,
+      "sfSymbol": "globe.americas",
+      "summary": "Reading GOES-19 visible, infrared, water vapor, and GeoColor channels.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Geostationary Orbit (GOES-19)",
+          "body": "Orbiting ~35,786 km above the equator, GOES-East scans CONUS every 5 minutes across 16 ABI spectral bands. Visible measures reflected sunlight; Infrared reads thermal brightness temperature 24/7; Water Vapor detects upper-level moisture and jet troughs."
+        }
+      ],
+      "keyTakeaways": [
+        "Bright IR clouds = very cold, high cloud tops.",
+        "Visible is unavailable after sunset without IR blending (GeoColor).",
+        "Dry slots on water vapor often signal deepening cyclones or severe risk."
+      ]
+    },
+    {
+      "id": "forecasting-fundamentals",
+      "title": "Forecasting Fundamentals",
+      "category": "Forecasting",
+      "readMinutes": 4,
+      "sfSymbol": "chart.xyaxis.line",
+      "summary": "Combining observations, numerical weather prediction models, and ensemble spread.",
+      "diagram": "none",
+      "sections": [
+        {
+          "heading": "Global NWP Models",
+          "body": "Comparing NOAA GFS, ECMWF IFS, DWD ICON, and ECCC GEM exposes forecast uncertainty honestly. Tight model agreement builds situational clarity; large divergence in timing, track, or precipitation signals sensitive regimes requiring close monitoring."
+        },
+        {
+          "heading": "Nowcasting",
+          "body": "Inside 0\u20133 hours, live surface observations (METAR/NWS), GOES imagery, and Doppler radar almost always outperform raw numerical model runs."
+        }
+      ],
+      "keyTakeaways": [
+        "Never rely on a single deterministic model run.",
+        "Read NWS Area Forecast Discussions (AFD) for forecaster reasoning.",
+        "Observations anchor every forecast cycle."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Area Forecast Discussion",
+      "abbreviation": "AFD",
+      "symbol": null,
+      "category": "Products",
+      "definition": "Technical text discussion issued by NWS WFOs detailing model reasoning and hazards."
+    },
+    {
+      "term": "Above Ground Level",
+      "abbreviation": "AGL",
+      "symbol": null,
+      "category": "Altitude",
+      "definition": "Height measured relative to local terrain surface rather than sea level."
+    },
+    {
+      "term": "Mean Sea Level",
+      "abbreviation": "MSL",
+      "symbol": null,
+      "category": "Altitude",
+      "definition": "Reference elevation representing average ocean surface level."
+    },
+    {
+      "term": "Convective Available Potential Energy",
+      "abbreviation": "CAPE",
+      "symbol": "J/kg",
+      "category": "Instability",
+      "definition": "Integrated buoyancy energy available to a rising air parcel from LFC to EL."
+    },
+    {
+      "term": "Convective Inhibition",
+      "abbreviation": "CIN",
+      "symbol": "J/kg",
+      "category": "Instability",
+      "definition": "Negative buoyancy ('cap') that a parcel must overcome before rising freely."
+    },
+    {
+      "term": "Lifted Index",
+      "abbreviation": "LI",
+      "symbol": "\u00b0C",
+      "category": "Instability",
+      "definition": "500 hPa environmental temp minus lifted surface parcel temp; negative values indicate instability."
+    },
+    {
+      "term": "Lifting Condensation Level",
+      "abbreviation": "LCL",
+      "symbol": "m / hPa",
+      "category": "Thermodynamics",
+      "definition": "Level at which an unsaturated rising parcel cools to saturation (cloud base proxy)."
+    },
+    {
+      "term": "Level of Free Convection",
+      "abbreviation": "LFC",
+      "symbol": "m / hPa",
+      "category": "Thermodynamics",
+      "definition": "Altitude above which a lifted parcel becomes warmer than its environment and accelerates upward."
+    },
+    {
+      "term": "Equilibrium Level",
+      "abbreviation": "EL",
+      "symbol": "m / hPa",
+      "category": "Thermodynamics",
+      "definition": "Altitude where a buoyant updraft cools back to environmental temperature (anvil height)."
+    },
+    {
+      "term": "Storm-Relative Helicity",
+      "abbreviation": "SRH",
+      "symbol": "m\u00b2/s\u00b2",
+      "category": "Kinematics",
+      "definition": "Measure of streamwise vorticity ingestion potential relative to a moving storm."
+    },
+    {
+      "term": "Bulk Wind Shear",
+      "abbreviation": "BWD",
+      "symbol": "kt / m/s",
+      "category": "Kinematics",
+      "definition": "Vector magnitude difference between winds at two distinct altitudes (e.g., 0\u20136 km)."
+    },
+    {
+      "term": "Low-Level Jet",
+      "abbreviation": "LLJ",
+      "symbol": "kt",
+      "category": "Kinematics",
+      "definition": "Fast wind corridor (~850 hPa) transporting moisture and enhancing low-level shear, often nocturnal."
+    },
+    {
+      "term": "Hodograph",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Diagrams",
+      "definition": "Polar plot mapping wind speed and direction vectors across height to visualize shear and curvature."
+    },
+    {
+      "term": "Skew-T Log-P",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Diagrams",
+      "definition": "Standard atmospheric sounding chart plotting temperature, dew point, and winds versus pressure."
+    },
+    {
+      "term": "Decibels of Z",
+      "abbreviation": "dBZ",
+      "symbol": "dBZ",
+      "category": "Radar",
+      "definition": "Logarithmic radar reflectivity scale proportional to hydrometeor size and concentration."
+    },
+    {
+      "term": "Correlation Coefficient",
+      "abbreviation": "CC / \u03c1hv",
+      "symbol": "\u03c1hv",
+      "category": "Radar",
+      "definition": "Dual-pol radar metric measuring uniformity of targets; drops sharply (<0.7) inside tornado debris."
+    },
+    {
+      "term": "Differential Reflectivity",
+      "abbreviation": "ZDR",
+      "symbol": "dB",
+      "category": "Radar",
+      "definition": "Dual-pol ratio contrasting horizontal vs. vertical target backscatter to identify rain/hail shapes."
+    },
+    {
+      "term": "Multi-Radar Multi-Sensor",
+      "abbreviation": "MRMS",
+      "symbol": null,
+      "category": "Radar",
+      "definition": "NOAA system blending NEXRAD, Canadian radars, gauges, and models into 3D mosaics."
+    },
+    {
+      "term": "Hook Echo",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Radar",
+      "definition": "Curved precipitation appendage wrapping around the inflow notch of a supercell mesocyclone."
+    },
+    {
+      "term": "Bounded Weak Echo Region",
+      "abbreviation": "BWER",
+      "symbol": null,
+      "category": "Radar",
+      "definition": "Vault of low reflectivity beneath high echoes marking an extremely strong rotating updraft."
+    },
+    {
+      "term": "Bright Band",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Radar",
+      "definition": "Enhanced reflectivity ring caused by snow melting into water-coated flakes at the freezing level."
+    },
+    {
+      "term": "Rear-Flank Downdraft",
+      "abbreviation": "RFD",
+      "symbol": null,
+      "category": "Supercell",
+      "definition": "Sinking dry/cooled air wrapping behind a supercell mesocyclone; key to tornadogenesis."
+    },
+    {
+      "term": "Forward-Flank Downdraft",
+      "abbreviation": "FFD",
+      "symbol": null,
+      "category": "Supercell",
+      "definition": "Primary rain-cooled precipitation shaft extending downstream of a supercell updraft."
+    },
+    {
+      "term": "Wall Cloud",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Supercell",
+      "definition": "Localized lowering beneath a rain-free cloud base; persistent rotation indicates danger."
+    },
+    {
+      "term": "Shelf Cloud",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Severe",
+      "definition": "Low wedge-shaped horizontal cloud attached to the parent storm along an outflow gust front."
+    },
+    {
+      "term": "Quasi-Linear Convective System",
+      "abbreviation": "QLCS",
+      "symbol": null,
+      "category": "Severe",
+      "definition": "Organized line of thunderstorms (squall line) capable of straight-line winds and brief tornadoes."
+    },
+    {
+      "term": "Bow Echo",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Severe",
+      "definition": "Radar line bowed outward by a rear-inflow jet, signifying damaging surface winds."
+    },
+    {
+      "term": "Derecho",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Severe",
+      "definition": "Long-lived, widespread convectively induced windstorm spanning \u2265 240\u2013400 miles with gusts \u2265 58 mph."
+    },
+    {
+      "term": "Mesoscale Convective System",
+      "abbreviation": "MCS",
+      "symbol": null,
+      "category": "Severe",
+      "definition": "Organized complex of thunderstorms persisting for several hours across \u2265 100 km."
+    },
+    {
+      "term": "Precipitable Water",
+      "abbreviation": "PWAT",
+      "symbol": "in / mm",
+      "category": "Moisture",
+      "definition": "Depth of liquid water produced if all vapor in an atmospheric column condensed."
+    },
+    {
+      "term": "Dew Point",
+      "abbreviation": "Td",
+      "symbol": "\u00b0C / \u00b0F",
+      "category": "Moisture",
+      "definition": "Temperature to which air must cool at constant pressure to reach 100% saturation."
+    },
+    {
+      "term": "Wet-Bulb Temperature",
+      "abbreviation": "Tw",
+      "symbol": "\u00b0C / \u00b0F",
+      "category": "Moisture",
+      "definition": "Lowest temperature reachable purely through evaporative cooling; key to sleet/snow thresholds."
+    },
+    {
+      "term": "Relative Humidity",
+      "abbreviation": "RH",
+      "symbol": "%",
+      "category": "Moisture",
+      "definition": "Ratio of actual vapor pressure to saturation vapor pressure at the current air temperature."
+    },
+    {
+      "term": "Lapse Rate",
+      "abbreviation": "\u0393",
+      "symbol": "\u00b0C/km",
+      "category": "Thermodynamics",
+      "definition": "Rate of temperature decrease with altitude; dry adiabatic is 9.8 \u00b0C/km."
+    },
+    {
+      "term": "Temperature Inversion",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Thermodynamics",
+      "definition": "Layer where temperature increases with height, strongly capping vertical mixing and convection."
+    },
+    {
+      "term": "Density Altitude",
+      "abbreviation": "DA",
+      "symbol": "ft / m",
+      "category": "Aviation",
+      "definition": "Pressure altitude corrected for non-standard temperature; measures air density for aircraft lift."
+    },
+    {
+      "term": "METAR",
+      "abbreviation": "METAR",
+      "symbol": null,
+      "category": "Aviation",
+      "definition": "Standardized hourly aviation routine surface weather observation report."
+    },
+    {
+      "term": "Visual Flight Rules",
+      "abbreviation": "VFR",
+      "symbol": null,
+      "category": "Aviation",
+      "definition": "Ceiling > 3,000 ft AGL and visibility > 5 statute miles."
+    },
+    {
+      "term": "Marginal VFR",
+      "abbreviation": "MVFR",
+      "symbol": null,
+      "category": "Aviation",
+      "definition": "Ceiling 1,000\u20133,000 ft AGL and/or visibility 3\u20135 statute miles."
+    },
+    {
+      "term": "Instrument Flight Rules",
+      "abbreviation": "IFR",
+      "symbol": null,
+      "category": "Aviation",
+      "definition": "Ceiling 500\u2013999 ft AGL and/or visibility 1 to <3 statute miles."
+    },
+    {
+      "term": "Low IFR",
+      "abbreviation": "LIFR",
+      "symbol": null,
+      "category": "Aviation",
+      "definition": "Ceiling < 500 ft AGL and/or visibility < 1 statute mile."
+    },
+    {
+      "term": "Isobar",
+      "abbreviation": null,
+      "symbol": "hPa",
+      "category": "Analysis",
+      "definition": "Contour line connecting points of equal barometric pressure on a surface map."
+    },
+    {
+      "term": "Isotherm",
+      "abbreviation": null,
+      "symbol": "\u00b0C",
+      "category": "Analysis",
+      "definition": "Contour line connecting locations of equal air temperature."
+    },
+    {
+      "term": "Isodrosotherm",
+      "abbreviation": null,
+      "symbol": "\u00b0F / \u00b0C",
+      "category": "Analysis",
+      "definition": "Contour line connecting points of equal dew point temperature."
+    },
+    {
+      "term": "Dryline",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Boundaries",
+      "definition": "Boundary separating humid air from arid desert air; frequent focal point for Plains supercells."
+    },
+    {
+      "term": "Outflow Boundary",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Boundaries",
+      "definition": "Cool gust-front boundary left behind by thunderstorms that can spark secondary convection."
+    },
+    {
+      "term": "County Warning Area",
+      "abbreviation": "CWA",
+      "symbol": null,
+      "category": "NWS",
+      "definition": "Set of counties managed by a given NWS Weather Forecast Office (e.g., DTX)."
+    },
+    {
+      "term": "Weather Forecast Office",
+      "abbreviation": "WFO",
+      "symbol": null,
+      "category": "NWS",
+      "definition": "Regional NWS operations center issuing forecasts, discussions, and severe warnings."
+    },
+    {
+      "term": "Storm Prediction Center",
+      "abbreviation": "SPC",
+      "symbol": null,
+      "category": "NWS",
+      "definition": "National NWS center in Norman, OK issuing convective outlooks and tornado/severe watches."
+    },
+    {
+      "term": "Coordinated Universal Time",
+      "abbreviation": "UTC / Z",
+      "symbol": "Z",
+      "category": "Time",
+      "definition": "Standard global meteorological reference time ('Zulu'); EST = UTC\u22125, EDT = UTC\u22124."
+    },
+    {
+      "term": "Knot",
+      "abbreviation": "kt",
+      "symbol": "kt",
+      "category": "Units",
+      "definition": "One nautical mile per hour (~1.151 mph or 0.514 m/s)."
+    },
+    {
+      "term": "Hectopascal / Millibar",
+      "abbreviation": "hPa / mb",
+      "symbol": "hPa",
+      "category": "Units",
+      "definition": "Standard pressure units; 1 hPa equals exactly 1 mb. Sea level standard is 1013.25 hPa (29.92 inHg)."
+    },
+    {
+      "term": "Specific Area Message Encoding",
+      "abbreviation": "SAME",
+      "symbol": null,
+      "category": "Radio",
+      "definition": "6-digit digital header transmitted on NOAA Weather Radio specifying county FIPS codes."
+    },
+    {
+      "term": "Emergency Alert System",
+      "abbreviation": "EAS",
+      "symbol": null,
+      "category": "Radio",
+      "definition": "National public warning broadcast network relaying urgent alerts across radio and TV."
+    },
+    {
+      "term": "Geostationary Operational Environmental Satellite",
+      "abbreviation": "GOES",
+      "symbol": null,
+      "category": "Satellite",
+      "definition": "NOAA weather satellites matching Earth's rotation (GOES-19 serves East/Great Lakes)."
+    },
+    {
+      "term": "Orographic Lift",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Lift",
+      "definition": "Forced upward deflection of moist air crossing hills or mountains."
+    },
+    {
+      "term": "Shortwave Trough",
+      "abbreviation": null,
+      "symbol": null,
+      "category": "Synoptic",
+      "definition": "Smaller ripple inside a broader jet stream wave promoting focused upward motion and storm initiation."
+    }
+  ]
+}

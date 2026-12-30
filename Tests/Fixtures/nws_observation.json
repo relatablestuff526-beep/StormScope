@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "timestamp": "2026-12-30T02:53:00+00:00",
+    "textDescription": "Mostly Cloudy",
+    "temperature": { "unitCode": "wmoUnit:degC", "value": 1.0 },
+    "dewpoint": { "unitCode": "wmoUnit:degC", "value": -4.0 },
+    "windDirection": { "unitCode": "wmoUnit:degree_(angle)", "value": 360 },
+    "windSpeed": { "unitCode": "wmoUnit:km_h-1", "value": 14.832 },
+    "windGust": { "unitCode": "wmoUnit:km_h-1", "value": null },
+    "barometricPressure": { "unitCode": "wmoUnit:Pa", "value": 101896.44 },
+    "seaLevelPressure": { "unitCode": "wmoUnit:Pa", "value": null },
+    "visibility": { "unitCode": "wmoUnit:m", "value": 16093.44 },
+    "relativeHumidity": { "unitCode": "wmoUnit:percent", "value": 69.27 },
+    "windChill": { "unitCode": "wmoUnit:degC", "value": -3.13 },
+    "heatIndex": { "unitCode": "wmoUnit:degC", "value": null },
+    "precipitationLastHour": null
+  }
+}
