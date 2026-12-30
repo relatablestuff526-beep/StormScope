@@ -1,5 +1,5 @@
 # StormScope SHA-256 Checksums
-# Generated (UTC): 2026-12-30T03:39:49Z
+# Generated (UTC): 2026-12-30T03:41:06Z
 3b357b3e7e9ec203e91ee3afb0a3d6b5318077f93eb04e5360b12e0a3af24f1a  ./App/AppState.swift
 e404762ef32768c9ca88773585efac41c8b11b72ad93c7e82b643a028aeaa3ae  ./App/GlobalSearchView.swift
 97325a09aaba43ca5ff925659f33522b37531e76325e79dca2f934d59582b0a4  ./App/LocationManagerView.swift
@@ -78,7 +78,7 @@ b97e427b986f4157b59c36bb9de0f34b1decb0464d10c6c6bf48fa836ca45370  ./Models/Widge
 1762c499f437731201cb21161c965fc5bd9890250c1d70c79354d3013cd0c7af  ./Persistence/ObservationExporter.swift
 38dc5828d3532bd0106b71371dc013f5244184ae1fd48e7bc08e63adbdd40a8b  ./Persistence/SwiftDataModels.swift
 84b13da459f345cf4f456db8c12d6c9331cabe9e140fe4edfd7ff57ef546778d  ./Persistence/WidgetSnapshotStore.swift
-d7e4c09893581e2cf4e64c887db89da5136a4582f4d91936296791811afc6bcd  ./project.yml
+5c9298e6f3d8793258dde61b23bfc7209e135cc162c6f22ce156007faa4cade2  ./project.yml
 4d379d5b159146f143657a2211351a257cae1a211d73ddfd67389c941c12ca27  ./README.md
 4d84e731f377637e6ab218c7c5fda30f105fb5d47135a3ef0f50bd2763ce890a  ./RELEASE.md
 bd2bcd734cb5e3c79141f8536197889c79bd4e6625dc20afd9c88431267e0846  ./Resources/Assets.xcassets/AccentColor.colorset/Contents.json
@@ -92,9 +92,9 @@ a083b96889051c8537b3425bd72a7167089771be137ddd26be53ece261a0b1ed  ./Resources/Pr
 99b433ff9b3638d923807407026b023e842bca26f5a1890a438a12c4b8ef657a  ./Resources/radio_reference.json
 5dd7080bf2239491874489d3a8c5519928428e98694060c67f6b403d6d43d2fd  ./Resources/WidgetInfo.plist
 e023b643a9a68a619a86ceb9e85bec5669c8e2af10b2fccedf8693bce2b1d711  ./scripts/generate_checksums.sh
-534aa6f35132678b52f9272f1380c4028b1c9a83ecb5d788315744c8954ad4ac  ./scripts/generate_pbxproj.py
+9335b8f30f366cf6dd156bc8a8e4bce953df11f3f1a7b15431f50a361c124ef4  ./scripts/generate_pbxproj.py
 fb7e119dbd9d2a1ed051f1cfdd1dd06e60be2cc4a536e8d3f0e91259183b2662  ./scripts/package_simulator_build.sh
-da5376a00a3d60c761b6f513210bc08c2e98e51dc9f47519bff62893d4211832  ./StormScope.xcodeproj/project.pbxproj
+0dfa2373c11ad226eb3581de8a56aa2fbc623a0bba623d0e365054bdf4705dec  ./StormScope.xcodeproj/project.pbxproj
 0799b9e74530839ef01f9188e47fc904444e0de79af729ebecfad5aae15cad97  ./StormScope.xcodeproj/xcshareddata/xcschemes/StormScope.xcscheme
 c3211dfaf806574c0386880f543b1a3ec98e5035c6522cd7fd4906aff213e1fb  ./Tests/Fixtures/awc_metar.json
 b40a36ea904da7d57524e4ad887ab6dde6fcf571e8f95fe291de980a6894f9a9  ./Tests/Fixtures/nws_alerts.json

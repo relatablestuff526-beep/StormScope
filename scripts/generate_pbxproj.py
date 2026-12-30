@@ -321,7 +321,7 @@ tst_s = {
     "PRODUCT_NAME": "\"$(TARGET_NAME)\"",
     "GENERATE_INFOPLIST_FILE": "YES",
     "BUNDLE_LOADER": "\"$(TEST_HOST)\"",
-    "TEST_HOST": "\"$(BUILT_PRODUCTS_DIR)/StormScope.app/$(BUNDLE_EXECUTABLE_NAME)\"",
+    "TEST_HOST": "\"$(BUILT_PRODUCTS_DIR)/StormScope.app/StormScope\"",
 }
 emit_cfg(c_tst_d, "Debug", tst_s)
 emit_cfg(c_tst_r, "Release", tst_s)

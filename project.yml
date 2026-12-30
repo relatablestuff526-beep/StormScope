@@ -102,7 +102,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.stormscope.app.tests
         GENERATE_INFOPLIST_FILE: YES
         BUNDLE_LOADER: "$(TEST_HOST)"
-        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/StormScope.app/$(BUNDLE_EXECUTABLE_NAME)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/StormScope.app/StormScope"
 
   StormScopeUITests:
     type: bundle.ui-testing
