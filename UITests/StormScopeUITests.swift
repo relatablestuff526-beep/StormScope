@@ -14,7 +14,7 @@ final class StormScopeUITests: XCTestCase {
 
         // Switch primary tabs
         app.buttons["Advanced Radar"].tap()
-        XCTAssertTrue(app.staticTexts["NEXRAD N0Q"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["NEXRAD N0Q"].waitForExistence(timeout: 5))
 
         app.buttons["Severe Weather Center"].tap()
         XCTAssertTrue(app.segmentedControls.firstMatch.waitForExistence(timeout: 5))

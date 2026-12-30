@@ -1,0 +1,133 @@
+name: Release Unsigned IPA
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to create/update (e.g. v1.0.0)"
+        required: false
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+env:
+  PROJECT_NAME: StormScope
+  SCHEME: StormScope
+  DERIVED_DATA: build/DerivedData-iOS
+
+jobs:
+  build-unsigned-ipa:
+    name: Build & Publish Unsigned arm64 IPA (macos-15-intel)
+    runs-on: macos-15-intel
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Resolve version & tag
+        id: meta
+        run: |
+          if [[ "${GITHUB_EVENT_NAME}" == "push" && "${GITHUB_REF}" == refs/tags/* ]]; then
+            TAG="${GITHUB_REF_NAME}"
+          else
+            TAG="${{ github.event.inputs.tag || 'v1.0.0' }}"
+          fi
+          VERSION="${TAG#v}"
+          echo "TAG=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "VERSION=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "Building unsigned arm64 IPA for ${TAG} (version ${VERSION})"
+
+      - name: Select latest Xcode
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -n 1)/Contents/Developer"
+          xcodebuild -version
+
+      - name: Generate Xcode Project (prebuilt XcodeGen or committed pbxproj)
+        timeout-minutes: 3
+        run: |
+          if command -v xcodegen >/dev/null 2>&1; then
+            xcodegen generate
+          elif curl -fsSL --retry 2 --max-time 60 -o /tmp/xcodegen.zip "https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip"; then
+            unzip -q -o /tmp/xcodegen.zip -d /tmp/xcodegen_bin
+            /tmp/xcodegen_bin/xcodegen/bin/xcodegen generate
+          else
+            echo "::warning::Could not download prebuilt XcodeGen; using committed StormScope.xcodeproj"
+            test -f "${PROJECT_NAME}.xcodeproj/project.pbxproj"
+          fi
+
+      - name: Build StormScope Release (iphoneos arm64, unsigned)
+        run: |
+          xcodebuild build \
+            -project "${PROJECT_NAME}.xcodeproj" \
+            -scheme "${SCHEME}" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath "${DERIVED_DATA}" \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=NO \
+            VALID_ARCHS=arm64 \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            EXPANDED_CODE_SIGN_IDENTITY="" \
+            ENABLE_BITCODE=NO
+
+      - name: Package Unsigned IPA & SHA-256 Checksum
+        run: |
+          chmod +x scripts/package_unsigned_ipa.sh
+          ./scripts/package_unsigned_ipa.sh \
+            "${DERIVED_DATA}/Build/Products/Release-iphoneos/StormScope.app" \
+            "${{ steps.meta.outputs.VERSION }}" \
+            dist
+
+      - name: Upload IPA Workflow Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: "StormScope-${{ steps.meta.outputs.VERSION }}-unsigned-ipa"
+          path: dist/
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.TAG }}
+          VERSION: ${{ steps.meta.outputs.VERSION }}
+        run: |
+          IPA_FILE="dist/StormScope-${VERSION}-unsigned.ipa"
+          SHA_FILE="dist/StormScope-${VERSION}-unsigned.ipa.sha256"
+          SHA_VAL="$(awk '{print $1}' "$SHA_FILE")"
+
+          cat > /tmp/release_notes.md <<EOF
+          ## StormScope ${TAG} (Unsigned arm64 iOS Release IPA)
+
+          - **File:** \`StormScope-${VERSION}-unsigned.ipa\`
+          - **SHA-256:** \`${SHA_VAL}\`
+          - **Architecture:** \`arm64\` (\`iphoneos\` Release build via Xcode on \`macos-15-intel\`)
+          - **Target:** iOS 17.0+ (includes embedded \`StormScopeWidgets.appex\`)
+          - **API Keys Required:** **None (0)** — public NWS, Open-Meteo, AWC METAR, IEM NEXRAD/Q2, RainViewer, NOAA OpenGeo MRMS, and NOAA GOES-19 endpoints only.
+
+          ### Important Signing Notice
+          This IPA is **unsigned** — no Apple certificates or provisioning profiles are embedded or fabricated.
+          - **Standard unmodified iOS devices cannot install unsigned IPAs directly.**
+          - To install on a physical iPhone/iPad, re-sign the IPA with your own Apple Developer account or sideloading tool (e.g., **Sideloadly**, **AltStore**, **SideStore**, or **Xcode**) and configure your own bundle ID / App Groups if you want shared live WidgetKit data.
+          - See [RELEASE.md](https://github.com/${{ github.repository }}/blob/main/RELEASE.md) and [BUILD.md](https://github.com/${{ github.repository }}/blob/main/BUILD.md) for full details.
+
+          ### Safety Disclaimers
+          StormScope does **not** replace Wireless Emergency Alerts (WEA), NOAA Weather Radio, outdoor sirens, or official emergency management instructions. iPhones cannot receive 162 MHz NOAA Weather Radio or transmit EAS/SAME signals without external hardware.
+          EOF
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$IPA_FILE" "$SHA_FILE" --clobber
+            gh release edit "$TAG" --notes-file /tmp/release_notes.md --title "StormScope ${TAG} (Unsigned iOS IPA)"
+          else
+            gh release create "$TAG" "$IPA_FILE" "$SHA_FILE" \
+              --title "StormScope ${TAG} (Unsigned iOS IPA)" \
+              --notes-file /tmp/release_notes.md \
+              --target "${GITHUB_SHA}"
+          fi

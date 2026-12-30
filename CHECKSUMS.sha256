@@ -1,5 +1,5 @@
 # StormScope SHA-256 Checksums
-# Generated (UTC): 2026-12-30T03:45:57Z
+# Generated (UTC): 2026-12-30T04:12:14Z
 3b357b3e7e9ec203e91ee3afb0a3d6b5318077f93eb04e5360b12e0a3af24f1a  ./App/AppState.swift
 e404762ef32768c9ca88773585efac41c8b11b72ad93c7e82b643a028aeaa3ae  ./App/GlobalSearchView.swift
 97325a09aaba43ca5ff925659f33522b37531e76325e79dca2f934d59582b0a4  ./App/LocationManagerView.swift
@@ -56,6 +56,7 @@ bef3f2d15923b485f32b290a68190bf5d6e6d2a8b0ca4483a8d60446b7b928d4  ./Features/Sev
 3a80027ffb7eccc783df710308a29196a4d36ecfa695ec95354e421b6b979b45  ./Features/WeatherRadio/OfflineReferenceLoader.swift
 cffbbccc4c8334e1b0ccfcf02bb6987768f2c4cf8dc130752056c331e256fc65  ./Features/WeatherRadio/WeatherRadioView.swift
 746f0e4053543e85684cb8f28b35a948d093cc21f20dd497b46931923b429a70  ./.github/workflows/ios-ci.yml
+de6e4462072c890f9e9521ecd584a98203e0c999ad71140403bfae0ec508baa2  ./.github/workflows/release-ipa.yml
 4e60fbd5739dd803dec2008a00f083f21901e30afbeebf42ed59c3e914281152  ./.gitignore
 ac26ae234bd6ccffd4c978f9829388c47848df6aea782e2a1c33614ce2215411  ./Location/LocationService.swift
 99d7aff753185e913c624df3f03cade082c98da2a3c30227cb7f86fbdf97259d  ./Models/AlertModels.swift
@@ -94,6 +95,7 @@ a083b96889051c8537b3425bd72a7167089771be137ddd26be53ece261a0b1ed  ./Resources/Pr
 e023b643a9a68a619a86ceb9e85bec5669c8e2af10b2fccedf8693bce2b1d711  ./scripts/generate_checksums.sh
 9335b8f30f366cf6dd156bc8a8e4bce953df11f3f1a7b15431f50a361c124ef4  ./scripts/generate_pbxproj.py
 fb7e119dbd9d2a1ed051f1cfdd1dd06e60be2cc4a536e8d3f0e91259183b2662  ./scripts/package_simulator_build.sh
+d40da1abfcb3ad7c96f5ac9180b6b7f6e3050257b5462f175775ab9751afa9e1  ./scripts/package_unsigned_ipa.sh
 0dfa2373c11ad226eb3581de8a56aa2fbc623a0bba623d0e365054bdf4705dec  ./StormScope.xcodeproj/project.pbxproj
 0799b9e74530839ef01f9188e47fc904444e0de79af729ebecfad5aae15cad97  ./StormScope.xcodeproj/xcshareddata/xcschemes/StormScope.xcscheme
 c3211dfaf806574c0386880f543b1a3ec98e5035c6522cd7fd4906aff213e1fb  ./Tests/Fixtures/awc_metar.json
@@ -104,5 +106,5 @@ ce35f846096b366c05087ec658b473f2c39386df43cd0aa96ddb069cc41fd94d  ./Tests/Meteor
 791171b18b22f629c47f629035ffd507b752e4aa88a9365717e8a049ef2ac7e7  ./Tests/ParsingAndModelsTests.swift
 3ecc9acbbc1352e467aac5907bd034a5c2f8596c007f395d319f58a167ac61f3  ./Tests/PersistenceAndCachingTests.swift
 08202706a301d0f366153a25764118750f7f1b0cfece9cda73057a66a6a1ed45  ./Tests/UnitConverterTests.swift
-b9c9bebe520ebb739f5f7035d3c212d35a740f72f2f03cc53eca086bb6e0dc1d  ./UITests/StormScopeUITests.swift
+4826345f5f4185afe96ac74909c40ae3a5ea2acc8c8e92f170770c1a4aa66ad5  ./UITests/StormScopeUITests.swift
 319ecf18a572504f48036928b4485bbed3fecea03e4d6969fbc97f3feb571a79  ./Widgets/StormScopeWidgets.swift
