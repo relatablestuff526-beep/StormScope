@@ -1,5 +1,5 @@
 # StormScope SHA-256 Checksums
-# Generated (UTC): 2026-12-30T03:41:06Z
+# Generated (UTC): 2026-12-30T03:45:57Z
 3b357b3e7e9ec203e91ee3afb0a3d6b5318077f93eb04e5360b12e0a3af24f1a  ./App/AppState.swift
 e404762ef32768c9ca88773585efac41c8b11b72ad93c7e82b643a028aeaa3ae  ./App/GlobalSearchView.swift
 97325a09aaba43ca5ff925659f33522b37531e76325e79dca2f934d59582b0a4  ./App/LocationManagerView.swift
@@ -44,7 +44,7 @@ d814c15e3faa5ed07e50d52522b2004a6e6928502735f8e323ba8e780ef7179b  ./Features/Obs
 0d8f5b153ea0e020b4adc0c71c03bb681a94f29c8779f2c5b3ec20939431e74e  ./Features/Observations/ObservationsView.swift
 98b8a41a81754ec44a00ebbad3625e94acdb74967af30a89dfc9878e16fff64c  ./Features/Radar/RadarMapView.swift
 734608c63ae6fe9000f5117a07e2d0476d272d6babb25c62557108b837cba7a3  ./Features/Radar/RadarTileOverlay.swift
-0c3a881248c313ad48e9dc2d73539d25c05ac97656909f4e7cf09a6ea502f982  ./Features/Radar/RadarViewModel.swift
+48469703784524d5f4e0b190214ac625ca86a7a07f38775ec535446d472ce5ab  ./Features/Radar/RadarViewModel.swift
 88f3ea3537850f64fb22a4b7fe815b2b111a327cfce8a3b5eba2919cf806995c  ./Features/Radar/RadarView.swift
 cf9218a5b2c794580112e30a11c7ab03a9d194b66b358759e5c39d27a0e65baf  ./Features/ReferenceLibrary/MeteorologyDiagramView.swift
 c138c9e9fa013c9e9437d61bf05697044f7c4b48292700c4f31755d60553f992  ./Features/ReferenceLibrary/ReferenceLibraryView.swift
@@ -75,7 +75,7 @@ b97e427b986f4157b59c36bb9de0f34b1decb0464d10c6c6bf48fa836ca45370  ./Models/Widge
 0ca239e0214f6d7565a6389a77c2934337a4b91a9c48a0782da84d6d7e71a522  ./Notifications/AlertNotificationManager.swift
 5cdab49a7a8ba09d213742512267bd92f417632872f620806e3bc5a28f9e26d6  ./Notifications/LiveActivityManager.swift
 1ceb318dd23e02dd1500cec18c16379e85bc574f359eb2371a32b7ddff1f4f07  ./Persistence/CacheManager.swift
-1762c499f437731201cb21161c965fc5bd9890250c1d70c79354d3013cd0c7af  ./Persistence/ObservationExporter.swift
+a610ceb2b9bb57d9163f4b8860c1047e3fe624f88132ea12e5d96c25148a851b  ./Persistence/ObservationExporter.swift
 38dc5828d3532bd0106b71371dc013f5244184ae1fd48e7bc08e63adbdd40a8b  ./Persistence/SwiftDataModels.swift
 84b13da459f345cf4f456db8c12d6c9331cabe9e140fe4edfd7ff57ef546778d  ./Persistence/WidgetSnapshotStore.swift
 5c9298e6f3d8793258dde61b23bfc7209e135cc162c6f22ce156007faa4cade2  ./project.yml

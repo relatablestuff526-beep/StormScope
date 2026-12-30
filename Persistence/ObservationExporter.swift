@@ -50,25 +50,25 @@ public enum ObservationExporter {
     public static func renderCSV(items: [ExportItem]) -> String {
         var lines = ["id,observed_at_utc,location,county,latitude,longitude,phenomenon,temp_c,wind_ms,gust_ms,wind_dir_deg,precip_mm,visib_km,pressure_hpa,clouds,notes,has_photo"]
         for i in items {
-            let row = [
-                csvEscape(i.id),
-                csvEscape(i.observedAtISO),
-                csvEscape(i.locationName),
-                csvEscape(i.county ?? ""),
-                i.latitude.map { String(format: "%.5f", $0) } ?? "",
-                i.longitude.map { String(format: "%.5f", $0) } ?? "",
-                csvEscape(i.phenomenon),
-                i.temperatureC.map { String(format: "%.1f", $0) } ?? "",
-                i.windSpeedMs.map { String(format: "%.1f", $0) } ?? "",
-                i.windGustMs.map { String(format: "%.1f", $0) } ?? "",
-                i.windDirectionDeg.map { String(format: "%.0f", $0) } ?? "",
-                i.precipitationMm.map { String(format: "%.2f", $0) } ?? "",
-                i.visibilityKm.map { String(format: "%.1f", $0) } ?? "",
-                i.pressureHPa.map { String(format: "%.1f", $0) } ?? "",
-                csvEscape(i.cloudCondition),
-                csvEscape(i.notes),
-                i.hasPhoto ? "true" : "false"
-            ]
+            var row: [String] = []
+            row.reserveCapacity(17)
+            row.append(csvEscape(i.id))
+            row.append(csvEscape(i.observedAtISO))
+            row.append(csvEscape(i.locationName))
+            row.append(csvEscape(i.county ?? ""))
+            row.append(i.latitude.map { String(format: "%.5f", $0) } ?? "")
+            row.append(i.longitude.map { String(format: "%.5f", $0) } ?? "")
+            row.append(csvEscape(i.phenomenon))
+            row.append(i.temperatureC.map { String(format: "%.1f", $0) } ?? "")
+            row.append(i.windSpeedMs.map { String(format: "%.1f", $0) } ?? "")
+            row.append(i.windGustMs.map { String(format: "%.1f", $0) } ?? "")
+            row.append(i.windDirectionDeg.map { String(format: "%.0f", $0) } ?? "")
+            row.append(i.precipitationMm.map { String(format: "%.2f", $0) } ?? "")
+            row.append(i.visibilityKm.map { String(format: "%.1f", $0) } ?? "")
+            row.append(i.pressureHPa.map { String(format: "%.1f", $0) } ?? "")
+            row.append(csvEscape(i.cloudCondition))
+            row.append(csvEscape(i.notes))
+            row.append(i.hasPhoto ? "true" : "false")
             lines.append(row.joined(separator: ","))
         }
         return lines.joined(separator: "\n")

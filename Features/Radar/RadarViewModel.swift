@@ -69,7 +69,7 @@ public final class RadarViewModel {
         }
 
         // Estimate synoptic steering motion vector from live Open-Meteo 850/500 hPa winds
-        if let upper = try? await repository.loadUpperAir(location: location),
+        if let upper = try? await repository.loadUpperAir(for: location),
            let nowHour = upper.hours.min(by: { abs($0.time.timeIntervalSinceNow) < abs($1.time.timeIntervalSinceNow) }),
            let l850 = nowHour.levels.first(where: { $0.pressureHPa == 850 }),
            let l500 = nowHour.levels.first(where: { $0.pressureHPa == 500 }),
