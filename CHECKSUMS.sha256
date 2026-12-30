@@ -1,5 +1,5 @@
 # StormScope SHA-256 Checksums
-# Generated (UTC): 2026-12-30T03:27:37Z
+# Generated (UTC): 2026-12-30T03:39:49Z
 3b357b3e7e9ec203e91ee3afb0a3d6b5318077f93eb04e5360b12e0a3af24f1a  ./App/AppState.swift
 e404762ef32768c9ca88773585efac41c8b11b72ad93c7e82b643a028aeaa3ae  ./App/GlobalSearchView.swift
 97325a09aaba43ca5ff925659f33522b37531e76325e79dca2f934d59582b0a4  ./App/LocationManagerView.swift
@@ -55,7 +55,8 @@ d2d1732ee2369902ae597bfe5dfcc8b3541c1b736e6b7349e23be5237461cf71  ./Features/Sev
 bef3f2d15923b485f32b290a68190bf5d6e6d2a8b0ca4483a8d60446b7b928d4  ./Features/SevereWeather/SevereWeatherView.swift
 3a80027ffb7eccc783df710308a29196a4d36ecfa695ec95354e421b6b979b45  ./Features/WeatherRadio/OfflineReferenceLoader.swift
 cffbbccc4c8334e1b0ccfcf02bb6987768f2c4cf8dc130752056c331e256fc65  ./Features/WeatherRadio/WeatherRadioView.swift
-cad085aa0367f61caacdb9f189c082d24c755a33c80efb9a667c496f251bce04  ./.github/workflows/ios-ci.yml
+746f0e4053543e85684cb8f28b35a948d093cc21f20dd497b46931923b429a70  ./.github/workflows/ios-ci.yml
+4e60fbd5739dd803dec2008a00f083f21901e30afbeebf42ed59c3e914281152  ./.gitignore
 ac26ae234bd6ccffd4c978f9829388c47848df6aea782e2a1c33614ce2215411  ./Location/LocationService.swift
 99d7aff753185e913c624df3f03cade082c98da2a3c30227cb7f86fbdf97259d  ./Models/AlertModels.swift
 0efc3d9d945c394d5057e526f36c1c61a705186cf2b40f51ef724297b81bff10  ./Models/AtmosphericModels.swift
